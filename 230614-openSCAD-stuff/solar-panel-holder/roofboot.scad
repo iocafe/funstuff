@@ -1,0 +1,66 @@
+// use <hdim.scad> 
+use <anglebar.scad> 
+// use <pipe.scad> 
+use <bolt.scad> 
+
+boot_length = 100;
+bearing_yp = 0.5;
+bearing_zp = 0.6;
+anglebar_diam = 1.5*2.54;
+anglebar_t = 0.4;
+
+fixing_pipe_OD = 2.54;
+fixing_pipe_w = 1.0;
+bearing_OD = 2.2;
+bearing_ID = 0.8;
+bearing_w = 0.8;
+
+module roofboot(angle = 0)
+{
+   
+    difference()
+    {
+        translate([0,
+            boot_length * bearing_yp 
+            - boot_length/2,
+            -anglebar_diam * bearing_zp]) 
+        rotate([180,0,90])
+            anglebar(boot_length, 
+            anglebar_diam, anglebar_t);
+        
+        rotate([90,0,90]) {
+            cylinder(d = bearing_OD, 
+                h=fixing_pipe_w+0.1, 
+                center=true, $fn=20);
+        }
+    }
+
+    translate([-anglebar_t/2,0,0]) 
+    bearing();
+}        
+
+
+module bearing()
+{
+    rotate([90,0,90]) {
+        difference()
+        {
+            color ("yellow")
+            cylinder(d = fixing_pipe_OD, 
+                h=fixing_pipe_w, center=true, $fn=20);
+            cylinder(d = bearing_OD, 
+                h=fixing_pipe_w+0.1, center=true, $fn=20);
+        }
+        
+        difference()
+        {
+            color ("red")
+            cylinder(d = bearing_OD, 
+                h=bearing_w, center=true, $fn=20);
+            cylinder(d = bearing_ID, 
+                h=bearing_w+0.1, center=true, $fn=20);
+        }
+    }
+}
+
+roofboot(0);

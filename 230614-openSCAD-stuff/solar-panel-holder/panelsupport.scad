@@ -74,8 +74,8 @@ module panelsupport(angle = 0, panel_width=67, panel_height=132)
     }
 
     // Top horizontal support pipe
-    translate([0, -2*pipe_diam, -1.5*pipe_diam]) 
-    pipe(panel_width-2*pipe_end_d+pipe_diam, pipe_diam);
+    /* translate([0, -2*pipe_diam, -1.5*pipe_diam]) 
+    pipe(panel_width-2*pipe_end_d+pipe_diam, pipe_diam); */
 
 
     // Solar panel placeholder

@@ -432,7 +432,17 @@ truss_pos = [-1,
 
 n_truss = 5;
 
-roof(house_sz[0], house_sz[1], toilet_cut_d, truss_pos, n_truss, 1);
+roof(house_sz[0], house_sz[1], toilet_cut_d, truss_pos, n_truss, 2);
+
+/*
+// Top row, 630 cm, 6 panels
+translate([0, -580, -50])
+cube([20, 630, 20]);
+
+// Bottom row, 420 cm, 4 panels
+translate([0, -370, -80])
+cube([20, 420, 20]);
+*/
 
 /*
 truss_width = house_sz[1] + 2 * roof_overlap;

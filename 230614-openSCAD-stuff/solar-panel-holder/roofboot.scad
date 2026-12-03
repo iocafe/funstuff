@@ -2,9 +2,9 @@
 use <anglebar.scad> 
 use <bolt.scad> 
 
-boot_length = 140;
+boot_length = 130;
 boot_extend = 1.2;
-bearing_yp = 0.2;
+bearing_yp = 0.15;
 bearing_zp = 0.6;
 anglebar_diam = 1.5*2.54;
 anglebar_t = 0.4;

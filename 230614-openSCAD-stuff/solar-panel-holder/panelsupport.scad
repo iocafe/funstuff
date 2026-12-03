@@ -4,10 +4,10 @@ use <pipe.scad>
 use <smallhinge.scad> 
 
 
-top_spacing = 25;
-bottom_spacing = 30;
+top_spacing = 23;
+bottom_spacing = 32;
 extra_width = 3; // Extra width added for for panel fixture
-extra_length = top_spacing+4; // Extra length to central angle bar fixed to panel
+extra_length = top_spacing+2; // Extra length to central angle bar fixed to panel
 panel_thickness = 2.54;
 anglebar_diam = 2.54;
 anglebar_t = 0.3;
@@ -18,7 +18,7 @@ hinge_dx = 0.15;
 hinge_dz = -anglebar_t - 0.1;
 hinge_adj = 0.1;
 hinge_leaf_length = 4.4; 
-turn_hanle_len = 8;
+turn_hanle_len = 9;
 
 module panelsupport(angle = 0, panel_width=67, panel_height=132)
 {

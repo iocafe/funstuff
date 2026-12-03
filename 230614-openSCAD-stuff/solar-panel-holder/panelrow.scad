@@ -8,8 +8,9 @@ use <motor.scad>
 dims = false;
 panel_x_step = 97;
 panel_center_extra = 15;
-pipe_above_hinge = 35;
-pipe_below_hinge = 70;
+pipe_above_hinge = 30;
+pipe_below_hinge = 65;
+twin_pipe_dist = 2;
 
 anglebar_diam = 2.54;
 anglebar_t = 0.3;
@@ -40,7 +41,7 @@ module panelgrid(north_south_angle = 0,
             + 2*panel_center_extra - panel_x_step+pipe_diam;
         translate([0, pipe_above_hinge, 0]) 
         pipe(hor_pipe_l, pipe_diam);
-        translate([0, pipe_above_hinge-4, pipe_diam]) 
+        translate([0, pipe_above_hinge-twin_pipe_dist, pipe_diam]) 
         pipe(hor_pipe_l, pipe_diam);
        
         // Left and right support pipes

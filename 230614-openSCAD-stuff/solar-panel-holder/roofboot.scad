@@ -3,8 +3,9 @@ use <anglebar.scad>
 // use <pipe.scad> 
 use <bolt.scad> 
 
-boot_length = 100;
-bearing_yp = 0.5;
+boot_length = 140;
+boot_extend = 1.2;
+bearing_yp = 0.2;
 bearing_zp = 0.6;
 anglebar_diam = 1.5*2.54;
 anglebar_t = 0.4;
@@ -15,28 +16,43 @@ bearing_OD = 2.2;
 bearing_ID = 0.8;
 bearing_w = 0.8;
 
-module roofboot(angle = 0)
+module roofboot(boot_height = 300, angle = 0)
 {
    
-    difference()
+    translate([anglebar_diam, 0, 0]) 
     {
-        translate([0,
-            boot_length * bearing_yp 
-            - boot_length/2,
-            -anglebar_diam * bearing_zp]) 
-        rotate([180,0,90])
+        difference()
+        {
+            rotate([angle,0,0])
+            translate([0,
+                boot_length * bearing_yp 
+                - boot_length/2,
+                -anglebar_diam * bearing_zp]) 
+            rotate([180,0,90])
             anglebar(boot_length, 
-            anglebar_diam, anglebar_t);
-        
-        rotate([90,0,90]) {
-            cylinder(d = bearing_OD, 
-                h=fixing_pipe_w+0.1, 
-                center=true, $fn=20);
+                anglebar_diam, anglebar_t);
+            
+            rotate([90,0,90]) {
+                cylinder(d = bearing_OD, 
+                    h=fixing_pipe_w+0.1, 
+                    center=true, $fn=20);
+            }
         }
-    }
 
-    translate([-anglebar_t/2,0,0]) 
-    bearing();
+        translate([-anglebar_t-anglebar_t/2,0,0]) 
+        bearing();
+        
+        rotate([0,0,180])
+        translate([-fixing_pipe_w/2+anglebar_t-0.1,0,0]) 
+        bolt();
+        
+        translate([-fixing_pipe_w-0.8,
+            anglebar_diam/2,
+            (boot_height+boot_extend)/2-boot_extend]) 
+        rotate([0,90,180])
+        straight_anglebar(boot_height+boot_extend, 
+            anglebar_diam, anglebar_t);
+    }   
 }        
 
 
@@ -63,4 +79,4 @@ module bearing()
     }
 }
 
-roofboot(0);
+roofboot(300, 20);

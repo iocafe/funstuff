@@ -2,6 +2,7 @@
 use <anglebar.scad> 
 use <roofboot.scad> 
 use <pipe.scad> 
+use <bolt.scad> 
 
 gearbox_l = 4.6;
 gearbox_w = 3.2;
@@ -121,7 +122,7 @@ module pulley_wheel(diam = 3, bore = 0.6, angle = 0)
     }
 }
 
-module motor_assembly()
+module motor_assembly(angle = 0)
 {
     motor();
     
@@ -129,7 +130,7 @@ module motor_assembly()
         + pulley_belt_w/2
         + pulley_elbow_w
         + 0.01])
-    pulley_wheel(1.4, motor_shaft_t);
+    pulley_wheel(1.4, motor_shaft_t, angle*3.3);
     
     difference()
     {
@@ -191,8 +192,48 @@ module motor_assembly()
                 center = true, $fn=20);
             }
         }    
+
+          translate([anglebar_bar_diam - 1.0,
+            anglebar_bar_l/2 
+            - anglebar_bar_pos
+            - anglebar_bar_diam
+            - 1,
+            -anglebar_bar_t])
+          cylinder(d = 0.8, 
+            h = anglebar_bar_t + 0.4,
+            center = true, $fn=20);
+
+          translate([-anglebar_bar_diam + 1.0,
+            anglebar_bar_l/2 
+            - anglebar_bar_pos
+            - anglebar_bar_diam
+            - 1,
+            -anglebar_bar_t])
+          cylinder(d = 0.8, 
+            h = anglebar_bar_t + 0.4,
+            center = true, $fn=20);
+
+          translate([anglebar_bar_diam - 1.0,
+            -anglebar_bar_l/2 
+            - anglebar_bar_pos
+            + anglebar_bar_diam
+            + 1,
+            -anglebar_bar_t])
+          cylinder(d = 0.8, 
+            h = anglebar_bar_t + 0.4,
+            center = true, $fn=20);
+
+          translate([-anglebar_bar_diam + 1.0,
+            -anglebar_bar_l/2 
+            - anglebar_bar_pos
+            + anglebar_bar_diam
+            + 1,
+            -anglebar_bar_t])
+          cylinder(d = 0.8, 
+            h = anglebar_bar_t + 0.4,
+            center = true, $fn=20);
     }
-    
+
     translate([0,
         anglebar_bar_l/2-anglebar_bar_pos,
         0])
@@ -205,31 +246,64 @@ module motor_assembly()
     translate([0,
         -anglebar_bar_l/2-anglebar_bar_pos,
         0])
-//    rotate([0,0,180])
     straight_anglebar((anglebar_bar_diam
         - anglebar_bar_t)*2, 
         anglebar_bar_diam,
         anglebar_bar_t);
+    
+    hand_dist = 12;
+    hand_offs = 1;
+    
+    translate([hand_offs,
+        -hand_dist,
+        0.3])
+    hand(angle);
 }
 
-module handle()
+module hand(angle = 0)
 {
-    translate([0,0,0.5])
-    rotate([0,90,0])
-    bearing(); 
+    hand_len = 5;
+    hand_d = 1.2;
+    fixing_pipe_OD = 2.5;
+    bearing_OD = 2.2;
+    fixing_pipe_l = 2;
     
-    translate([0,0,2])
-    rotate([0,90,0])
-    bearing(); 
-    
-//    rotate([0,90,0])
-//    pipe(1, 2.5, 0.15, false,
-//        [0.5,0.68,0.69, 0.7]);
+    rotate(angle)
+    {
+        translate([0,0,0.5])
+        rotate([0,90,0])
+        bearing(false); 
+        
+        translate([0,0,2.2])
+        rotate([0,90,0])
+        bearing(false); 
+        
+        translate([0,0,1.4])
+        difference()
+        {
+            color ("yellow")
+            cylinder(d = fixing_pipe_OD, 
+                h=fixing_pipe_l, center=true, $fn=20);
+            cylinder(d = bearing_OD, 
+                h=fixing_pipe_l+0.1, center=true, $fn=20);
+        }
+
+        
+        translate([0,0,2.9])
+        rotate([0,90,0])
+        bolt(6.2, 0.6, 3.7, 5.4);
+
+        translate([0,0,-1.3])
+        pulley_wheel(4.0, 0.8);
+        
+        translate([-hand_len/2+hand_d/2,0,-2.5])
+        cube([hand_len+2*hand_d,hand_d, hand_d], center = true);
+    }
 }
 
-motor_assembly();
+ motor_assembly(20);
 // motor();
-//handle();
+// hand(00);
 // pulley_wheel(5, 0.8, 10);
 
 

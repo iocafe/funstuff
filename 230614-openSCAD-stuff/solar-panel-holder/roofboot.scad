@@ -1,6 +1,5 @@
 // use <hdim.scad> 
 use <anglebar.scad> 
-// use <pipe.scad> 
 use <bolt.scad> 
 
 boot_length = 140;
@@ -56,9 +55,10 @@ module roofboot(boot_height = 300, angle = 0)
 }        
 
 
-module bearing()
+module bearing(draw_fixing_pipe = true)
 {
     rotate([90,0,90]) {
+        if (draw_fixing_pipe)
         difference()
         {
             color ("yellow")
@@ -79,4 +79,5 @@ module bearing()
     }
 }
 
-roofboot(300, 20);
+// roofboot(300, 20);
+bearing();

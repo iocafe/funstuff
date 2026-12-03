@@ -3,11 +3,12 @@ use <anglebar.scad>
 use <pipe.scad> 
 use <panelsupport.scad> 
 use <roofboot.scad> 
+use <motor.scad> 
 
 dims = false;
 panel_x_step = 97;
 panel_center_extra = 15;
-pipe_above_hinge = 33;
+pipe_above_hinge = 35;
 pipe_below_hinge = 70;
 
 anglebar_diam = 2.54;
@@ -21,6 +22,12 @@ module panelgrid(north_south_angle = 0,
     east_west_angle = 0)
 {
     ver_pipe_l = pipe_above_hinge + pipe_below_hinge;
+    
+
+    translate([110, 20, 0])
+    rotate([0,0,-90])
+    motor_assembly();
+
     for (i = [0:n_panels-1]) 
     {
         xtmp =  i * panel_x_step - (n_panels/2 - 0.5) * panel_x_step;
@@ -51,6 +58,7 @@ module panelgrid(north_south_angle = 0,
             panelsupport(east_west_angle);
         }
     }
+    
 }        
 
 

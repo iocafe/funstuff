@@ -11,6 +11,9 @@ panel_center_extra = 15;
 pipe_above_hinge = 30;
 pipe_below_hinge = 65;
 twin_pipe_dist = 2;
+turn_hanle_len = 9;
+top_spacing = 23;
+extra_length = top_spacing+2; // Extra length to central angle bar fixed to panel
 
 anglebar_diam = 2.54;
 anglebar_t = 0.3;
@@ -28,6 +31,8 @@ module panelgrid(north_south_angle = 0,
     translate([110, 20, 0])
     rotate([0,0,-90])
     motor_assembly();
+    
+    connectbar(east_west_angle);
 
     for (i = [0:n_panels-1]) 
     {
@@ -59,8 +64,51 @@ module panelgrid(north_south_angle = 0,
             panelsupport(east_west_angle);
         }
     }
-    
 }        
+
+module connectbar(angle=0)
+{
+    l = (n_panels - 1) * panel_x_step + 2 * panel_center_extra + 3;
+    
+    hl = turn_hanle_len - 2;
+    
+    dx = -hl*sin(angle);
+    dz = -hl*cos(angle);
+
+    translate([/*panel_x_step/2 + */dx, extra_length, anglebar_diam/2 + dz])
+    {
+      difference()
+      {
+        rotate([0,180,0])
+        straight_anglebar(l, anglebar_diam);
+
+        for (i = [0:n_panels-1]) 
+        {
+            xtmp = ((i - (n_panels - 1)/2)) * panel_x_step;
+            x = (i < n_panels/2-1 || 
+                i > n_panels/2)
+                ? xtmp + sign(xtmp) * panel_center_extra
+                : xtmp;
+            
+            translate([x,0,-anglebar_diam/2])
+            rotate([90,0,0])
+            cylinder(d=1.3, h = 3*anglebar_t, center=true, $fn=20);
+        }
+      }
+
+      for (i = [0:n_panels-1]) 
+      {
+        xtmp = ((i - (n_panels - 1)/2)) * panel_x_step;
+        x = (i < n_panels/2-1 || 
+            i > n_panels/2)
+            ? xtmp + sign(xtmp) * panel_center_extra
+            : xtmp;
+        translate([x,-0.5,-anglebar_diam/2])
+        rotate([0,0,90])
+        bearing();
+      }
+    }
+}
 
 
 module animate()
@@ -74,4 +122,4 @@ module animate()
 
 // panelgrid(10, 20);
 animate();
-
+// connectbar();

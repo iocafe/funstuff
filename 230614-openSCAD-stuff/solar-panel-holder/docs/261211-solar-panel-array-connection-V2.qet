@@ -1,0 +1,2117 @@
+<project version="0.90" title="251205-solar-panel-array-connection">
+    <properties>
+        <property name="saveddate-eu" show="1">11-12-2026</property>
+        <property name="saveddate-us" show="1">2026-12-11</property>
+        <property name="saveddate" show="1">11 Dec 2026</property>
+        <property name="savedfilepath" show="1">/home/pekka/Documents/merilokki/2026/261205-solar-panel-array-connection-test-new-part-placement.qet</property>
+        <property name="savedtime" show="1">07:42</property>
+        <property name="savedfilename" show="1">261205-solar-panel-array-connection-test-new-part-placement</property>
+    </properties>
+    <newdiagrams>
+        <border rowsize="80" colsize="60" rows="8" cols="17" displaycols="true" displayrows="true"/>
+        <inset filename="" version="" title="" folio="%id/%total" displayAt="bottom" author="" plant="" date="null" indexrev="" auto_page_num="Create an auto folio numbering" locmach=""/>
+        <conductors condsize="1" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" conductor_color="" horizontal-alignment="AlignBottom" formula="" function="" num="_" type="multi" horizrotatetext="0" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false"/>
+        <report label="%f-%l%c"/>
+        <xrefs>
+            <xref xrefpos="" type="commutator" powerprefix="" slave_label="(%f-%l%c)" switchprefix="" displayhas="cross" snapto="label" showpowerctc="true" offset="0" delayprefix="" master_label="%f-%l%c"/>
+            <xref xrefpos="" type="protection" powerprefix="" slave_label="(%f-%l%c)" switchprefix="" displayhas="cross" snapto="label" showpowerctc="true" offset="0" delayprefix="" master_label="%f-%l%c"/>
+            <xref xrefpos="AlignTop" type="coil" powerprefix="" slave_label="(%f-%l%c)" switchprefix="" displayhas="cross" snapto="label" showpowerctc="true" offset="40" delayprefix="" master_label="%f-%l%c"/>
+        </xrefs>
+        <conductors_autonums current_autonum="" freeze_new_conductors="false"/>
+        <folio_autonums/>
+        <element_autonums current_autonum="" freeze_new_elements="false"/>
+    </newdiagrams>
+    <diagram rows="8" author="pekka" auto_page_num="Create an auto folio numbering" plant="" title="Solar panel array electric wiring V2" date="20261211" displayrows="true" freezeNewConductor="false" cols="17" freezeNewElement="false" height="660" version="0.90" order="1" folio="%id/%total" displayAt="bottom" colsize="60" indexrev="" displaycols="true" locmach="" rowsize="80" filename="251211">
+        <defaultconductor condsize="1" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" conductor_color="" horizontal-alignment="AlignBottom" formula="" function="" num="_" type="multi" horizrotatetext="0" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false"/>
+        <elements>
+            <element uuid="{0bd7fc90-1afd-4d28-9270-bd99a3273c1a}" z="-5" prefix="" type="embed://import/60_energy/11_water/01_Termicas-Fluidos2_Rafa/Solar-termica/captador-solar-inclid.elmt" orientation="0" x="70" freezeLabel="false" y="210">
+                <terminals>
+                    <terminal orientation="1" id="0" x="-1" y="-29"/>
+                    <terminal orientation="3" id="1" x="-26" y="-12"/>
+                    <terminal orientation="1" id="2" x="36" y="29"/>
+                    <terminal orientation="3" id="3" x="9" y="45"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                    <elementInformation name="comment" show="1"></elementInformation>
+                    <elementInformation name="label" show="1"></elementInformation>
+                    <elementInformation name="location" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{72bab575-dd81-42c0-9559-f8dce40f2f13}" Valignment="AlignTop" font="Sans Serif,6,-1,5,0,0,0,0,0,0,normal" text_from="ElementInfo" text_width="-1" keep_visual_rotation="true" rotation="0" Halignment="AlignLeft" x="-24" frame="false" y="-43.5">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{12841c70-57dd-43f9-9087-84bb4f6be6f7}" z="-2" prefix="" type="embed://import/10_electric/20_manufacturers_articles/wago/02_front/0000_accessories/0001_mounting-rails/0003_din-rail_ts35_cu_0100mm.elmt" orientation="0" x="340" freezeLabel="false" y="460">
+                <terminals/>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="designation" show="1">210-198</elementInformation>
+                    <elementInformation name="description" show="1">DIN-Rail TS35 Cu 100 mm</elementInformation>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                    <elementInformation name="comment" show="1"></elementInformation>
+                    <elementInformation name="manufacturer" show="1">WAGO</elementInformation>
+                    <elementInformation name="label" show="1"></elementInformation>
+                    <elementInformation name="location" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts/>
+                <texts_groups/>
+            </element>
+            <element uuid="{8b99f9e0-7f47-4cc4-b3e5-d9d6b5e2c810}" z="-2" prefix="" type="embed://import/10_electric/20_manufacturers_articles/wago/02_front/0000_accessories/0001_mounting-rails/0003_din-rail_ts35_cu_0100mm.elmt" orientation="0" x="340" freezeLabel="false" y="170">
+                <terminals/>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="designation" show="1">210-198</elementInformation>
+                    <elementInformation name="description" show="1">DIN-Rail TS35 Cu 100 mm</elementInformation>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                    <elementInformation name="comment" show="1"></elementInformation>
+                    <elementInformation name="manufacturer" show="1">WAGO</elementInformation>
+                    <elementInformation name="label" show="1"></elementInformation>
+                    <elementInformation name="location" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts/>
+                <texts_groups/>
+            </element>
+            <element uuid="{ddd34d46-8646-4146-bfa0-b4004cc704a5}" z="24" prefix="V" type="embed://import/10_electric/10_allpole/395_electronics_semiconductors/11_diodes/diode.elmt" orientation="3" x="910" freezeLabel="false" y="540">
+                <terminals>
+                    <terminal orientation="0" id="4" x="0" y="-16"/>
+                    <terminal orientation="2" id="5" x="0" y="16"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{a2162a1e-8313-4d73-a493-267395016dba}" Valignment="AlignTop" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_from="ElementInfo" text_width="-1" keep_visual_rotation="false" rotation="0" Halignment="AlignLeft" x="8" frame="false" y="-6.8334">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{4e466ccb-d5e3-4c75-9b59-05794c42a9cf}" z="24" prefix="" type="embed://import/60_energy/11_water/01_Termicas-Fluidos2_Rafa/Solar-termica/captador-solar-inclid.elmt" orientation="0" x="680" freezeLabel="false" y="450">
+                <terminals>
+                    <terminal orientation="1" id="6" x="-1" y="-29"/>
+                    <terminal orientation="3" id="7" x="-26" y="-12"/>
+                    <terminal orientation="1" id="8" x="36" y="29"/>
+                    <terminal orientation="3" id="9" x="9" y="45"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{72bab575-dd81-42c0-9559-f8dce40f2f13}" Valignment="AlignTop" font="Sans Serif,6,-1,5,0,0,0,0,0,0,normal" text_from="ElementInfo" text_width="-1" keep_visual_rotation="true" rotation="0" Halignment="AlignLeft" x="-24" frame="false" y="-43.5">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{f83d6318-30f6-460f-9f49-4c03e9e0a226}" z="24" prefix="" type="embed://import/10_electric/10_allpole/100_folio_referencing/01coming_arrow.elmt" orientation="0" x="840" freezeLabel="false" y="610">
+                <terminals>
+                    <terminal orientation="1" id="10" x="9" y="0"/>
+                </terminals>
+                <inputs/>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{9465f5e5-506d-4b64-8afe-00cf954d7cc1}" Valignment="AlignTop" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_from="ElementInfo" text_width="-1" keep_visual_rotation="true" rotation="0" Halignment="AlignLeft" x="-44" frame="false" y="-11.5">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{b0161547-f9e4-477b-af5f-6ea647d5dd47}" z="24" prefix="X" type="embed://import/10_electric/10_allpole/130_terminals_terminal_strips/90_terminal_strips_diagram/90-10-0111.elmt" orientation="0" x="890" freezeLabel="false" y="480">
+                <terminals>
+                    <terminal orientation="0" id="11" x="0" y="-36"/>
+                    <terminal orientation="2" id="12" x="0" y="36"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{6c8ffb1d-27c8-479f-a735-4a0c3489fee8}" Valignment="AlignTop" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" text_from="ElementInfo" text_width="-1" keep_visual_rotation="true" rotation="270" Halignment="AlignLeft" x="-12.5" frame="false" y="14">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{af4daff8-9fd0-4092-a900-715c630549f7}" z="24" prefix="X" type="embed://import/10_electric/10_allpole/130_terminals_terminal_strips/90_terminal_strips_diagram/90-10-0111.elmt" orientation="0" x="930" freezeLabel="false" y="480">
+                <terminals>
+                    <terminal orientation="0" id="13" x="0" y="-36"/>
+                    <terminal orientation="2" id="14" x="0" y="36"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                    <elementInformation name="comment" show="1"></elementInformation>
+                    <elementInformation name="label" show="1"></elementInformation>
+                    <elementInformation name="location" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{6c8ffb1d-27c8-479f-a735-4a0c3489fee8}" Valignment="AlignTop" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" text_from="ElementInfo" text_width="-1" keep_visual_rotation="true" rotation="270" Halignment="AlignLeft" x="-12.5" frame="false" y="14">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{68a549b5-adbb-49d1-bf2d-071096867249}" z="24" prefix="S" type="embed://import/10_electric/10_allpole/380_signaling_operating/21_selector_switches/015_inter_2.elmt" orientation="2" x="920" freezeLabel="false" y="570">
+                <terminals>
+                    <terminal orientation="0" id="15" x="10" y="-26"/>
+                    <terminal orientation="2" id="16" x="0" y="6"/>
+                    <terminal orientation="2" id="17" x="20" y="6"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="label" show="1">enable switch</elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{fcb935c6-3126-437b-9582-27378c607da7}" Valignment="AlignTop" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" text_from="ElementInfo" text_width="-1" keep_visual_rotation="true" rotation="180" Halignment="AlignLeft" x="-10" frame="false" y="10">
+                        <text>enable switch</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{fcd2f833-ada7-4afc-b656-b9cf9905053b}" z="23" prefix="" type="embed://import/10_electric/din-connector.elmt" orientation="0" x="390" freezeLabel="false" y="460">
+                <terminals>
+                    <terminal orientation="0" id="18" x="0" y="-36"/>
+                    <terminal orientation="2" id="19" x="0" y="36"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{7c8d6def-fb8e-41a2-8f42-2723d8d8d2de}" Valignment="AlignTop" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_from="ElementInfo" text_width="-1" keep_visual_rotation="false" rotation="270" Halignment="AlignLeft" x="-12.5" frame="false" y="14">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{952b6948-319e-4dd7-b140-7631144e2509}" z="24" prefix="" type="embed://import/10_electric/10_allpole/100_folio_referencing/02going_arrow.elmt" orientation="0" x="960" freezeLabel="false" y="610">
+                <terminals>
+                    <terminal orientation="3" id="20" x="-9" y="0"/>
+                </terminals>
+                <inputs/>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{b02763e0-9956-44b6-b531-77c75ddfb012}" Valignment="AlignTop" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_from="ElementInfo" text_width="-1" keep_visual_rotation="true" rotation="0" Halignment="AlignLeft" x="6" frame="false" y="-11.5">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{68fe6a03-9152-485c-8f48-cb2738e1e302}" z="10" prefix="" type="embed://import/10_electric/din-connector.elmt" orientation="0" x="430" freezeLabel="false" y="170">
+                <terminals>
+                    <terminal orientation="0" id="21" x="0" y="-36"/>
+                    <terminal orientation="2" id="22" x="0" y="36"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{392a9082-4d38-4098-b69e-9d201ce88010}" Valignment="AlignTop" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_from="ElementInfo" text_width="-1" keep_visual_rotation="false" rotation="270" Halignment="AlignLeft" x="-12.5" frame="false" y="14">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{a38c3cc4-003c-4088-ac4a-4be51fb3edbb}" z="25" prefix="" type="embed://import/10_electric/98_graphics/99_assembly_plan/01_thumbnails_mounting_plate/99_divers/circ_breaker_x2.elmt" orientation="0" x="260" freezeLabel="false" y="320">
+                <terminals/>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{00c65f40-a90c-4160-bab1-79f291d18cd6}" Valignment="AlignTop" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" text_from="ElementInfo" text_width="-1" keep_visual_rotation="true" rotation="0" Halignment="AlignLeft" x="3" frame="false" y="-66.95">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                    <dynamic_elmt_text uuid="{5eeab789-ad5b-482e-bd96-8cb962b949d7}" Valignment="AlignTop" font="Sans Serif,4,-1,5,0,0,0,0,0,0,normal" text_from="UserText" text_width="-1" keep_visual_rotation="true" rotation="0" Halignment="AlignLeft" x="-6" frame="false" y="-23.5">
+                        <text>_A</text>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{3fb8529b-e34d-4372-97e8-7e332f83f919}" z="10" prefix="S" type="embed://import/10_electric/10_allpole/380_signaling_operating/21_selector_switches/015_inter_2.elmt" orientation="2" x="590" freezeLabel="false" y="120">
+                <terminals>
+                    <terminal orientation="0" id="23" x="10" y="-26"/>
+                    <terminal orientation="2" id="24" x="0" y="6"/>
+                    <terminal orientation="2" id="25" x="20" y="6"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                    <elementInformation name="comment" show="1"></elementInformation>
+                    <elementInformation name="label" show="1"></elementInformation>
+                    <elementInformation name="location" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{fcb935c6-3126-437b-9582-27378c607da7}" Valignment="AlignTop" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" text_from="ElementInfo" text_width="-1" keep_visual_rotation="true" rotation="180" Halignment="AlignLeft" x="-10" frame="false" y="10">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{021f32e4-e8f8-46c9-827b-ee36c5c51fcb}" z="23" prefix="" type="embed://import/10_electric/din-connector.elmt" orientation="0" x="400" freezeLabel="false" y="460">
+                <terminals>
+                    <terminal orientation="0" id="26" x="0" y="-36"/>
+                    <terminal orientation="2" id="27" x="0" y="36"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{c810b713-0987-4be4-8d83-c6a850cff8b1}" Valignment="AlignTop" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_from="ElementInfo" text_width="-1" keep_visual_rotation="false" rotation="270" Halignment="AlignLeft" x="-12.5" frame="false" y="14">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{bea1b9b4-da22-401a-8e69-4875806a97ae}" z="10" prefix="V" type="embed://import/10_electric/10_allpole/395_electronics_semiconductors/11_diodes/diode.elmt" orientation="3" x="660" freezeLabel="false" y="80">
+                <terminals>
+                    <terminal orientation="0" id="28" x="0" y="-16"/>
+                    <terminal orientation="2" id="29" x="0" y="16"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                    <elementInformation name="comment" show="1"></elementInformation>
+                    <elementInformation name="label" show="1"></elementInformation>
+                    <elementInformation name="location" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{a2162a1e-8313-4d73-a493-267395016dba}" Valignment="AlignTop" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_from="ElementInfo" text_width="-1" keep_visual_rotation="false" rotation="0" Halignment="AlignLeft" x="-10" frame="false" y="-20">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{32e57b3f-5b03-496b-a871-9448ba6adb6a}" z="10" prefix="S" type="embed://import/10_electric/10_allpole/380_signaling_operating/21_selector_switches/015_inter_2.elmt" orientation="2" x="750" freezeLabel="false" y="120">
+                <terminals>
+                    <terminal orientation="0" id="30" x="10" y="-26"/>
+                    <terminal orientation="2" id="31" x="0" y="6"/>
+                    <terminal orientation="2" id="32" x="20" y="6"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                    <elementInformation name="comment" show="1"></elementInformation>
+                    <elementInformation name="label" show="1"></elementInformation>
+                    <elementInformation name="location" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{fcb935c6-3126-437b-9582-27378c607da7}" Valignment="AlignTop" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" text_from="ElementInfo" text_width="-1" keep_visual_rotation="true" rotation="180" Halignment="AlignLeft" x="-20" frame="false" y="10">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{d4763ce4-814d-42f6-b838-cfecf13f070a}" z="23" prefix="" type="embed://import/10_electric/din-connector.elmt" orientation="0" x="440" freezeLabel="false" y="460">
+                <terminals>
+                    <terminal orientation="0" id="33" x="0" y="-36"/>
+                    <terminal orientation="2" id="34" x="0" y="36"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{56200bf7-6a7e-4ea5-b7e5-70979971f3a5}" Valignment="AlignTop" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_from="ElementInfo" text_width="-1" keep_visual_rotation="false" rotation="270" Halignment="AlignLeft" x="-12.5" frame="false" y="14">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{2d0fc7c5-6d5e-4360-b204-a2c4b9bcb849}" z="10" prefix="" type="embed://import/10_electric/din-connector.elmt" orientation="0" x="440" freezeLabel="false" y="170">
+                <terminals>
+                    <terminal orientation="0" id="35" x="0" y="-36"/>
+                    <terminal orientation="2" id="36" x="0" y="36"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{71c603bd-b502-45d7-90e6-0344de43a22b}" Valignment="AlignTop" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_from="ElementInfo" text_width="-1" keep_visual_rotation="false" rotation="270" Halignment="AlignLeft" x="-12.5" frame="false" y="14">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{2ad02004-0d1b-47e1-ac12-c88f8dd7a692}" z="10" prefix="V" type="embed://import/10_electric/10_allpole/395_electronics_semiconductors/11_diodes/diode.elmt" orientation="3" x="820" freezeLabel="false" y="80">
+                <terminals>
+                    <terminal orientation="0" id="37" x="0" y="-16"/>
+                    <terminal orientation="2" id="38" x="0" y="16"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                    <elementInformation name="comment" show="1"></elementInformation>
+                    <elementInformation name="label" show="1"></elementInformation>
+                    <elementInformation name="location" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{a2162a1e-8313-4d73-a493-267395016dba}" Valignment="AlignTop" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_from="ElementInfo" text_width="-1" keep_visual_rotation="false" rotation="0" Halignment="AlignLeft" x="-10" frame="false" y="-10">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{5c45bb1d-9e6a-4959-98c2-1eccf5be2802}" z="10" prefix="" type="embed://import/10_electric/din-connector.elmt" orientation="0" x="410" freezeLabel="false" y="170">
+                <terminals>
+                    <terminal orientation="0" id="39" x="0" y="-36"/>
+                    <terminal orientation="2" id="40" x="0" y="36"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{84ff9d99-77de-4936-a7c1-0be55ab2ea22}" Valignment="AlignTop" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_from="ElementInfo" text_width="-1" keep_visual_rotation="false" rotation="270" Halignment="AlignLeft" x="-12.5" frame="false" y="14">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{8450ef01-db27-456b-9d64-a77aae11c896}" z="23" prefix="" type="embed://import/10_electric/din-connector.elmt" orientation="0" x="430" freezeLabel="false" y="460">
+                <terminals>
+                    <terminal orientation="0" id="41" x="0" y="-36"/>
+                    <terminal orientation="2" id="42" x="0" y="36"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{f35ba279-bd80-425e-b75e-668670949183}" Valignment="AlignTop" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_from="ElementInfo" text_width="-1" keep_visual_rotation="false" rotation="270" Halignment="AlignLeft" x="10" frame="false" y="-10">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{0f6ea96c-53b6-4946-ae54-b57bcbf485d5}" z="-2" prefix="" type="embed://import/10_electric/20_manufacturers_articles/wago/02_front/0000_accessories/0001_mounting-rails/0003_din-rail_ts35_cu_0100mm.elmt" orientation="0" x="340" freezeLabel="false" y="320">
+                <terminals/>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="designation" show="1">210-198</elementInformation>
+                    <elementInformation name="description" show="1">DIN-Rail TS35 Cu 100 mm</elementInformation>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                    <elementInformation name="manufacturer" show="1">WAGO</elementInformation>
+                </elementInformations>
+                <dynamic_texts/>
+                <texts_groups/>
+            </element>
+            <element uuid="{fdcb9d54-a0c3-447b-9666-340418f52dca}" z="23" prefix="" type="embed://import/10_electric/din-connector.elmt" orientation="0" x="410" freezeLabel="false" y="460">
+                <terminals>
+                    <terminal orientation="0" id="43" x="0" y="-36"/>
+                    <terminal orientation="2" id="44" x="0" y="36"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{57195200-2ea7-41da-8375-7da747109082}" Valignment="AlignTop" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_from="ElementInfo" text_width="-1" keep_visual_rotation="false" rotation="270" Halignment="AlignLeft" x="-12.5" frame="false" y="14">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{7d42052c-1bac-4856-82fa-270c8707757b}" z="10" prefix="V" type="embed://import/10_electric/10_allpole/395_electronics_semiconductors/11_diodes/diode.elmt" orientation="3" x="740" freezeLabel="false" y="80">
+                <terminals>
+                    <terminal orientation="0" id="45" x="0" y="-16"/>
+                    <terminal orientation="2" id="46" x="0" y="16"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                    <elementInformation name="comment" show="1"></elementInformation>
+                    <elementInformation name="label" show="1"></elementInformation>
+                    <elementInformation name="location" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{a2162a1e-8313-4d73-a493-267395016dba}" Valignment="AlignTop" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_from="ElementInfo" text_width="-1" keep_visual_rotation="false" rotation="0" Halignment="AlignLeft" x="-10" frame="false" y="-10">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{c871aa02-4037-433e-a2a2-98b5ec6e7f2a}" z="10" prefix="S" type="embed://import/10_electric/10_allpole/380_signaling_operating/21_selector_switches/015_inter_2.elmt" orientation="2" x="670" freezeLabel="false" y="120">
+                <terminals>
+                    <terminal orientation="0" id="47" x="10" y="-26"/>
+                    <terminal orientation="2" id="48" x="0" y="6"/>
+                    <terminal orientation="2" id="49" x="20" y="6"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                    <elementInformation name="comment" show="1"></elementInformation>
+                    <elementInformation name="label" show="1"></elementInformation>
+                    <elementInformation name="location" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{fcb935c6-3126-437b-9582-27378c607da7}" Valignment="AlignTop" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" text_from="ElementInfo" text_width="-1" keep_visual_rotation="true" rotation="180" Halignment="AlignLeft" x="-10" frame="false" y="10">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{b083a0fc-f38b-48ee-b962-48692ec6a86a}" z="10" prefix="S" type="embed://import/10_electric/10_allpole/380_signaling_operating/21_selector_switches/015_inter_2.elmt" orientation="2" x="830" freezeLabel="false" y="120">
+                <terminals>
+                    <terminal orientation="0" id="50" x="10" y="-26"/>
+                    <terminal orientation="2" id="51" x="0" y="6"/>
+                    <terminal orientation="2" id="52" x="20" y="6"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                    <elementInformation name="comment" show="1"></elementInformation>
+                    <elementInformation name="label" show="1"></elementInformation>
+                    <elementInformation name="location" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{fcb935c6-3126-437b-9582-27378c607da7}" Valignment="AlignTop" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" text_from="ElementInfo" text_width="-1" keep_visual_rotation="true" rotation="180" Halignment="AlignLeft" x="-20" frame="false" y="10">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{eeb53fbe-192c-49d1-8635-31f1d86d6cae}" z="23" prefix="" type="embed://import/10_electric/din-connector.elmt" orientation="0" x="420" freezeLabel="false" y="460">
+                <terminals>
+                    <terminal orientation="0" id="53" x="0" y="-36"/>
+                    <terminal orientation="2" id="54" x="0" y="36"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{a34e06a5-1a90-4b20-8453-8c62b77a9dc0}" Valignment="AlignTop" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_from="ElementInfo" text_width="-1" keep_visual_rotation="false" rotation="270" Halignment="AlignLeft" x="-12.5" frame="false" y="14">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{e3005a7f-212a-4a37-ab18-bb29b8d3f55d}" z="-8" prefix="" type="embed://import/60_energy/11_water/01_Termicas-Fluidos2_Rafa/Solar-termica/captador-solar-inclid.elmt" orientation="0" x="150" freezeLabel="false" y="480">
+                <terminals>
+                    <terminal orientation="1" id="55" x="-1" y="-29"/>
+                    <terminal orientation="3" id="56" x="-26" y="-12"/>
+                    <terminal orientation="1" id="57" x="36" y="29"/>
+                    <terminal orientation="3" id="58" x="9" y="45"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                    <elementInformation name="comment" show="1"></elementInformation>
+                    <elementInformation name="label" show="1"></elementInformation>
+                    <elementInformation name="location" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{72bab575-dd81-42c0-9559-f8dce40f2f13}" Valignment="AlignTop" font="Sans Serif,6,-1,5,0,0,0,0,0,0,normal" text_from="ElementInfo" text_width="-1" keep_visual_rotation="true" rotation="0" Halignment="AlignLeft" x="-24" frame="false" y="-43.5">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{2a3676d6-55e8-4c45-8a1c-822ffbccc82b}" z="10" prefix="V" type="embed://import/10_electric/10_allpole/395_electronics_semiconductors/11_diodes/diode.elmt" orientation="3" x="900" freezeLabel="false" y="80">
+                <terminals>
+                    <terminal orientation="0" id="59" x="0" y="-16"/>
+                    <terminal orientation="2" id="60" x="0" y="16"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                    <elementInformation name="comment" show="1"></elementInformation>
+                    <elementInformation name="label" show="1"></elementInformation>
+                    <elementInformation name="location" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{a2162a1e-8313-4d73-a493-267395016dba}" Valignment="AlignTop" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_from="ElementInfo" text_width="-1" keep_visual_rotation="false" rotation="0" Halignment="AlignLeft" x="-10" frame="false" y="-10">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{90473f59-ac68-4862-bea9-db3ced96edc5}" z="-5" prefix="" type="embed://import/60_energy/11_water/01_Termicas-Fluidos2_Rafa/Solar-termica/captador-solar-inclid.elmt" orientation="0" x="150" freezeLabel="false" y="230">
+                <terminals>
+                    <terminal orientation="1" id="61" x="-1" y="-29"/>
+                    <terminal orientation="3" id="62" x="-26" y="-12"/>
+                    <terminal orientation="1" id="63" x="36" y="29"/>
+                    <terminal orientation="3" id="64" x="9" y="45"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                    <elementInformation name="comment" show="1"></elementInformation>
+                    <elementInformation name="label" show="1"></elementInformation>
+                    <elementInformation name="location" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{72bab575-dd81-42c0-9559-f8dce40f2f13}" Valignment="AlignTop" font="Sans Serif,6,-1,5,0,0,0,0,0,0,normal" text_from="ElementInfo" text_width="-1" keep_visual_rotation="true" rotation="0" Halignment="AlignLeft" x="-24" frame="false" y="-43.5">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{05001e4d-b6c7-4fa2-bb53-75620e7021c3}" z="-7" prefix="" type="embed://import/60_energy/11_water/01_Termicas-Fluidos2_Rafa/Solar-termica/captador-solar-inclid.elmt" orientation="0" x="70" freezeLabel="false" y="450">
+                <terminals>
+                    <terminal orientation="1" id="65" x="-1" y="-29"/>
+                    <terminal orientation="3" id="66" x="-26" y="-12"/>
+                    <terminal orientation="1" id="67" x="36" y="29"/>
+                    <terminal orientation="3" id="68" x="9" y="45"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                    <elementInformation name="comment" show="1"></elementInformation>
+                    <elementInformation name="label" show="1"></elementInformation>
+                    <elementInformation name="location" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{72bab575-dd81-42c0-9559-f8dce40f2f13}" Valignment="AlignTop" font="Sans Serif,6,-1,5,0,0,0,0,0,0,normal" text_from="ElementInfo" text_width="-1" keep_visual_rotation="true" rotation="0" Halignment="AlignLeft" x="-24" frame="false" y="-43.5">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{2a92f011-ff06-4010-a005-b48267a8901a}" z="24" prefix="" type="embed://import/60_energy/11_water/01_Termicas-Fluidos2_Rafa/Solar-termica/captador-solar-inclid.elmt" orientation="0" x="150" freezeLabel="false" y="110">
+                <terminals>
+                    <terminal orientation="1" id="69" x="-1" y="-29"/>
+                    <terminal orientation="3" id="70" x="-26" y="-12"/>
+                    <terminal orientation="1" id="71" x="36" y="29"/>
+                    <terminal orientation="3" id="72" x="9" y="45"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                    <elementInformation name="comment" show="1"></elementInformation>
+                    <elementInformation name="label" show="1"></elementInformation>
+                    <elementInformation name="location" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{72bab575-dd81-42c0-9559-f8dce40f2f13}" Valignment="AlignTop" font="Sans Serif,6,-1,5,0,0,0,0,0,0,normal" text_from="ElementInfo" text_width="-1" keep_visual_rotation="true" rotation="0" Halignment="AlignLeft" x="-24" frame="false" y="-43.5">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{b09050ff-3833-4857-b601-bf179e576e7d}" z="-4" prefix="" type="embed://import/60_energy/11_water/01_Termicas-Fluidos2_Rafa/Solar-termica/captador-solar-inclid.elmt" orientation="0" x="70" freezeLabel="false" y="90">
+                <terminals>
+                    <terminal orientation="1" id="73" x="-1" y="-29"/>
+                    <terminal orientation="3" id="74" x="-26" y="-12"/>
+                    <terminal orientation="1" id="75" x="36" y="29"/>
+                    <terminal orientation="3" id="76" x="9" y="45"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                    <elementInformation name="comment" show="1"></elementInformation>
+                    <elementInformation name="label" show="1"></elementInformation>
+                    <elementInformation name="location" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{72bab575-dd81-42c0-9559-f8dce40f2f13}" Valignment="AlignTop" font="Sans Serif,6,-1,5,0,0,0,0,0,0,normal" text_from="ElementInfo" text_width="-1" keep_visual_rotation="true" rotation="0" Halignment="AlignLeft" x="-24" frame="false" y="-43.5">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{b6097c5f-c9b8-4923-8239-dba3653a9103}" z="10" prefix="V" type="embed://import/10_electric/10_allpole/395_electronics_semiconductors/11_diodes/diode.elmt" orientation="3" x="580" freezeLabel="false" y="80">
+                <terminals>
+                    <terminal orientation="0" id="77" x="0" y="-16"/>
+                    <terminal orientation="2" id="78" x="0" y="16"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                    <elementInformation name="comment" show="1"></elementInformation>
+                    <elementInformation name="label" show="1"></elementInformation>
+                    <elementInformation name="location" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{a2162a1e-8313-4d73-a493-267395016dba}" Valignment="AlignTop" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_from="ElementInfo" text_width="-1" keep_visual_rotation="false" rotation="0" Halignment="AlignLeft" x="-10" frame="false" y="-20">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{ee0b9858-240b-4ea3-a133-2fd855c6296b}" z="10" prefix="" type="embed://import/10_electric/din-connector.elmt" orientation="0" x="420" freezeLabel="false" y="170">
+                <terminals>
+                    <terminal orientation="0" id="79" x="0" y="-36"/>
+                    <terminal orientation="2" id="80" x="0" y="36"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{0e85f265-3a3f-4cdc-83fd-f6f35a83c124}" Valignment="AlignTop" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_from="ElementInfo" text_width="-1" keep_visual_rotation="false" rotation="270" Halignment="AlignLeft" x="-12.5" frame="false" y="14">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{9caa4783-7c5f-48c2-bff8-8c9ffaaad994}" z="10" prefix="S" type="embed://import/10_electric/10_allpole/380_signaling_operating/21_selector_switches/015_inter_2.elmt" orientation="2" x="910" freezeLabel="false" y="120">
+                <terminals>
+                    <terminal orientation="0" id="81" x="10" y="-26"/>
+                    <terminal orientation="2" id="82" x="0" y="6"/>
+                    <terminal orientation="2" id="83" x="20" y="6"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                    <elementInformation name="comment" show="1"></elementInformation>
+                    <elementInformation name="label" show="1"></elementInformation>
+                    <elementInformation name="location" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{fcb935c6-3126-437b-9582-27378c607da7}" Valignment="AlignTop" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" text_from="ElementInfo" text_width="-1" keep_visual_rotation="true" rotation="180" Halignment="AlignLeft" x="-20" frame="false" y="10">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{77e300c8-1595-4b73-8ee6-047bb3882592}" z="-9" prefix="" type="embed://import/60_energy/11_water/01_Termicas-Fluidos2_Rafa/Solar-termica/captador-solar-inclid.elmt" orientation="0" x="70" freezeLabel="false" y="330">
+                <terminals>
+                    <terminal orientation="1" id="84" x="-1" y="-29"/>
+                    <terminal orientation="3" id="85" x="-26" y="-12"/>
+                    <terminal orientation="1" id="86" x="36" y="29"/>
+                    <terminal orientation="3" id="87" x="9" y="45"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                    <elementInformation name="comment" show="1"></elementInformation>
+                    <elementInformation name="label" show="1"></elementInformation>
+                    <elementInformation name="location" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{72bab575-dd81-42c0-9559-f8dce40f2f13}" Valignment="AlignTop" font="Sans Serif,6,-1,5,0,0,0,0,0,0,normal" text_from="ElementInfo" text_width="-1" keep_visual_rotation="true" rotation="0" Halignment="AlignLeft" x="-24" frame="false" y="-43.5">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{4feb261c-6217-4464-8609-fe688cd1326b}" z="-6" prefix="" type="embed://import/60_energy/11_water/01_Termicas-Fluidos2_Rafa/Solar-termica/captador-solar-inclid.elmt" orientation="0" x="150" freezeLabel="false" y="350">
+                <terminals>
+                    <terminal orientation="1" id="88" x="-1" y="-29"/>
+                    <terminal orientation="3" id="89" x="-26" y="-12"/>
+                    <terminal orientation="1" id="90" x="36" y="29"/>
+                    <terminal orientation="3" id="91" x="9" y="45"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                    <elementInformation name="comment" show="1"></elementInformation>
+                    <elementInformation name="label" show="1"></elementInformation>
+                    <elementInformation name="location" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{72bab575-dd81-42c0-9559-f8dce40f2f13}" Valignment="AlignTop" font="Sans Serif,6,-1,5,0,0,0,0,0,0,normal" text_from="ElementInfo" text_width="-1" keep_visual_rotation="true" rotation="0" Halignment="AlignLeft" x="-30" frame="false" y="-40">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{3f805cae-f60b-4e22-bf83-8f0336885452}" z="10" prefix="" type="embed://import/10_electric/din-connector.elmt" orientation="0" x="390" freezeLabel="false" y="170">
+                <terminals>
+                    <terminal orientation="0" id="92" x="0" y="-36"/>
+                    <terminal orientation="2" id="93" x="0" y="36"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                    <elementInformation name="comment" show="1"></elementInformation>
+                    <elementInformation name="label" show="1"></elementInformation>
+                    <elementInformation name="location" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{84ff9d99-77de-4936-a7c1-0be55ab2ea22}" Valignment="AlignTop" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_from="ElementInfo" text_width="-1" keep_visual_rotation="false" rotation="270" Halignment="AlignLeft" x="-12.5" frame="false" y="14">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element uuid="{47214410-8c8e-418f-baf4-e346c4d39e7e}" z="24" prefix="" type="embed://import/60_energy/11_water/01_Termicas-Fluidos2_Rafa/Solar-termica/captador-solar-inclid.elmt" orientation="0" x="680" freezeLabel="false" y="560">
+                <terminals>
+                    <terminal orientation="1" id="94" x="-1" y="-29"/>
+                    <terminal orientation="3" id="95" x="-26" y="-12"/>
+                    <terminal orientation="1" id="96" x="36" y="29"/>
+                    <terminal orientation="3" id="97" x="9" y="45"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="formula" show="1"></elementInformation>
+                    <elementInformation name="comment" show="1"></elementInformation>
+                    <elementInformation name="label" show="1"></elementInformation>
+                    <elementInformation name="location" show="1"></elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text uuid="{72bab575-dd81-42c0-9559-f8dce40f2f13}" Valignment="AlignTop" font="Sans Serif,6,-1,5,0,0,0,0,0,0,normal" text_from="ElementInfo" text_width="-1" keep_visual_rotation="true" rotation="0" Halignment="AlignLeft" x="-24" frame="false" y="-43.5">
+                        <text></text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+        </elements>
+        <conductors>
+            <conductor condsize="1" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="1" vertirotatetext="270" y="0" x="40" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="{d7fd0bec-9f05-4651-a50b-29d7ffabeb41}" terminal2="17" function="" num="_" type="multi" horizrotatetext="0" element1="{f83d6318-30f6-460f-9f49-4c03e9e0a226}" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="-40" x="190" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="32" terminal2="{9f48f539-d614-4c11-99be-7be9df4956d6}" function="" num="_" element2="{7d42052c-1bac-4856-82fa-270c8707757b}" type="multi" horizrotatetext="0" userx="520" color2="#000000" usery="140" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="1" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="1" vertirotatetext="270" y="0" x="40" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="{975add6f-4ba5-44af-a4c0-e1f1c2024601}" terminal2="15" function="" num="_" type="multi" horizrotatetext="0" element1="{952b6948-319e-4dd7-b140-7631144e2509}" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="1" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="1" vertirotatetext="270" y="0" x="40" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="16" terminal2="{b51e5fc9-9fd8-4662-bde4-86b94aa4c095}" function="" num="_" element2="{af4daff8-9fd0-4092-a900-715c630549f7}" type="multi" horizrotatetext="0" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <segment length="-9" orientation="vertical"/>
+                <segment length="-1" orientation="vertical"/>
+                <segment length="10" orientation="horizontal"/>
+                <segment length="-21" orientation="vertical"/>
+                <segment length="-9" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="1" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="1" vertirotatetext="270" y="0" x="40" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="17" terminal2="{b51e5fc9-9fd8-4662-bde4-86b94aa4c095}" function="" num="_" element2="{b0161547-f9e4-477b-af5f-6ea647d5dd47}" type="multi" horizrotatetext="0" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <segment length="-9" orientation="vertical"/>
+                <segment length="-1" orientation="vertical"/>
+                <segment length="-10" orientation="horizontal"/>
+                <segment length="-21" orientation="vertical"/>
+                <segment length="-9" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="-40" x="270" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="52" terminal2="{9f48f539-d614-4c11-99be-7be9df4956d6}" function="" num="_" element2="{2ad02004-0d1b-47e1-ac12-c88f8dd7a692}" type="multi" horizrotatetext="0" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="0" x="0" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="{b51e5fc9-9fd8-4662-bde4-86b94aa4c095}" terminal2="48" function="" num="_" color="#ff0000" type="multi" horizrotatetext="0" element1="{2d0fc7c5-6d5e-4360-b204-a2c4b9bcb849}" userx="510" color2="#000000" usery="250" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <segment length="9" orientation="vertical"/>
+                <segment length="31" orientation="vertical"/>
+                <segment length="250" orientation="horizontal"/>
+                <segment length="-149" orientation="vertical"/>
+                <segment length="-20" orientation="horizontal"/>
+                <segment length="9" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="-40" x="30" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="25" terminal2="{9f48f539-d614-4c11-99be-7be9df4956d6}" function="" num="_" element2="{b6097c5f-c9b8-4923-8239-dba3653a9103}" type="multi" horizrotatetext="0" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="-40" x="190" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="31" terminal2="{40077d9a-942a-4a3a-a58a-5e1381cc2efa}" function="" num="_" element2="{7d42052c-1bac-4856-82fa-270c8707757b}" color="#ff0000" type="multi" horizrotatetext="0" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <segment length="-9" orientation="vertical"/>
+                <segment length="-1" orientation="vertical"/>
+                <segment length="20" orientation="horizontal"/>
+                <segment length="-20" orientation="vertical"/>
+                <segment length="-1" orientation="horizontal"/>
+                <segment length="-9" orientation="horizontal"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="0" x="0" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="61" terminal2="{b1c4ba1a-59d4-486a-8a61-255764b8f0b3}" function="" num="_" element2="{2d0fc7c5-6d5e-4360-b204-a2c4b9bcb849}" color="#ff0000" type="multi" horizrotatetext="0" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <segment length="5.66667" orientation="horizontal"/>
+                <segment length="61.3333" orientation="horizontal"/>
+                <segment length="-101" orientation="vertical"/>
+                <segment length="220" orientation="horizontal"/>
+                <segment length="21" orientation="vertical"/>
+                <segment length="9" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="0" x="0" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="{b51e5fc9-9fd8-4662-bde4-86b94aa4c095}" terminal2="31" function="" num="_" color="#ff0000" type="multi" horizrotatetext="0" element1="{021f32e4-e8f8-46c9-827b-ee36c5c51fcb}" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <segment length="7" orientation="vertical"/>
+                <segment length="59" orientation="vertical"/>
+                <segment length="180" orientation="horizontal"/>
+                <segment length="-172" orientation="vertical"/>
+                <segment length="190" orientation="horizontal"/>
+                <segment length="-291" orientation="vertical"/>
+                <segment length="-20" orientation="horizontal"/>
+                <segment length="7" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="0" x="0" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="{b51e5fc9-9fd8-4662-bde4-86b94aa4c095}" terminal2="32" function="" num="_" type="multi" horizrotatetext="0" element1="{fcd2f833-ada7-4afc-b656-b9cf9905053b}" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <segment length="7" orientation="vertical"/>
+                <segment length="49" orientation="vertical"/>
+                <segment length="180" orientation="horizontal"/>
+                <segment length="-172" orientation="vertical"/>
+                <segment length="140" orientation="horizontal"/>
+                <segment length="-281" orientation="vertical"/>
+                <segment length="20" orientation="horizontal"/>
+                <segment length="7" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="0" x="0" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="1" terminal2="{b1c4ba1a-59d4-486a-8a61-255764b8f0b3}" function="" num="_" element2="{68fe6a03-9152-485c-8f48-cb2738e1e302}" type="multi" horizrotatetext="0" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <segment length="-9" orientation="horizontal"/>
+                <segment length="-28" orientation="vertical"/>
+                <segment length="179" orientation="horizontal"/>
+                <segment length="-80" orientation="vertical"/>
+                <segment length="220" orientation="horizontal"/>
+                <segment length="31" orientation="vertical"/>
+                <segment length="9" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="0" x="0" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="0" terminal2="62" function="" num="_" color="#0000ff" type="multi" horizrotatetext="0" userx="90" color2="#000000" usery="210" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <segment length="9" orientation="horizontal"/>
+                <segment length="28" orientation="horizontal"/>
+                <segment length="37" orientation="vertical"/>
+                <segment length="1" orientation="horizontal"/>
+                <segment length="9" orientation="horizontal"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="0" x="0" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="65" terminal2="56" function="" num="_" color="#0000ff" type="multi" horizrotatetext="0" userx="110" color2="#000000" usery="450" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <segment length="9" orientation="horizontal"/>
+                <segment length="28" orientation="horizontal"/>
+                <segment length="47" orientation="vertical"/>
+                <segment length="1" orientation="horizontal"/>
+                <segment length="9" orientation="horizontal"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="0" x="0" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="{b1c4ba1a-59d4-486a-8a61-255764b8f0b3}" terminal2="55" function="" num="_" color="#ff0000" type="multi" horizrotatetext="0" element1="{d4763ce4-814d-42f6-b838-cfecf13f070a}" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <segment length="-12.3333" orientation="vertical"/>
+                <segment length="2.33333" orientation="vertical"/>
+                <segment length="-229.5" orientation="horizontal"/>
+                <segment length="41" orientation="vertical"/>
+                <segment length="-57.5" orientation="horizontal"/>
+                <segment length="-5.68434e-14" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="0" x="0" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="74" terminal2="{b1c4ba1a-59d4-486a-8a61-255764b8f0b3}" function="" num="_" element2="{5c45bb1d-9e6a-4959-98c2-1eccf5be2802}" type="multi" horizrotatetext="0" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <segment length="-9" orientation="horizontal"/>
+                <segment length="-28" orientation="vertical"/>
+                <segment length="379" orientation="horizontal"/>
+                <segment length="71" orientation="vertical"/>
+                <segment length="9" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="0" x="0" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="84" terminal2="89" function="" num="_" color="#0000ff" type="multi" horizrotatetext="0" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#0000ff" bicolor="false" freezeLabel="false">
+                <segment length="9" orientation="horizontal"/>
+                <segment length="28" orientation="horizontal"/>
+                <segment length="37" orientation="vertical"/>
+                <segment length="1" orientation="horizontal"/>
+                <segment length="9" orientation="horizontal"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="0" x="0" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="{b51e5fc9-9fd8-4662-bde4-86b94aa4c095}" terminal2="52" function="" num="_" type="multi" horizrotatetext="0" element1="{fdcb9d54-a0c3-447b-9666-340418f52dca}" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <segment length="6.75" orientation="vertical"/>
+                <segment length="0" orientation="horizontal"/>
+                <segment length="100" orientation="horizontal"/>
+                <segment length="-172.25" orientation="vertical"/>
+                <segment length="280" orientation="horizontal"/>
+                <segment length="-231.25" orientation="vertical"/>
+                <segment length="20" orientation="horizontal"/>
+                <segment length="6.75" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="-40" x="110" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="49" terminal2="{9f48f539-d614-4c11-99be-7be9df4956d6}" function="" num="_" element2="{bea1b9b4-da22-401a-8e69-4875806a97ae}" type="multi" horizrotatetext="0" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="-40" x="30" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="23" terminal2="49" function="" num="_" type="multi" horizrotatetext="0" userx="600" color2="#000000" usery="180" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <segment length="9" orientation="vertical"/>
+                <segment length="50" orientation="horizontal"/>
+                <segment length="-58" orientation="vertical"/>
+                <segment length="20" orientation="horizontal"/>
+                <segment length="9" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="0" x="0" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="{b51e5fc9-9fd8-4662-bde4-86b94aa4c095}" terminal2="83" function="" num="_" type="multi" horizrotatetext="0" element1="{8450ef01-db27-456b-9d64-a77aae11c896}" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <segment length="7" orientation="vertical"/>
+                <segment length="29" orientation="vertical"/>
+                <segment length="110" orientation="horizontal"/>
+                <segment length="-182" orientation="vertical"/>
+                <segment length="323.333" orientation="horizontal"/>
+                <segment length="-251" orientation="vertical"/>
+                <segment length="26.6667" orientation="horizontal"/>
+                <segment length="7" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="-40" x="350" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="83" terminal2="{9f48f539-d614-4c11-99be-7be9df4956d6}" function="" num="_" element2="{2a3676d6-55e8-4c45-8a1c-822ffbccc82b}" type="multi" horizrotatetext="0" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="-40" x="110" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="50" terminal2="83" function="" num="_" type="multi" horizrotatetext="0" userx="760" color2="#000000" usery="180" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <segment length="9" orientation="vertical"/>
+                <segment length="50" orientation="horizontal"/>
+                <segment length="-58" orientation="vertical"/>
+                <segment length="20" orientation="horizontal"/>
+                <segment length="9" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="-40" x="350" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="82" terminal2="{40077d9a-942a-4a3a-a58a-5e1381cc2efa}" function="" num="_" element2="{2a3676d6-55e8-4c45-8a1c-822ffbccc82b}" color="#ff0000" type="multi" horizrotatetext="0" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="-40" x="100" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="47" terminal2="32" function="" num="_" type="multi" horizrotatetext="0" userx="610" color2="#000000" usery="180" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <segment length="9" orientation="vertical"/>
+                <segment length="50" orientation="horizontal"/>
+                <segment length="-58" orientation="vertical"/>
+                <segment length="20" orientation="horizontal"/>
+                <segment length="9" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="-40" x="30" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="24" terminal2="{40077d9a-942a-4a3a-a58a-5e1381cc2efa}" function="" num="_" element2="{b6097c5f-c9b8-4923-8239-dba3653a9103}" color="#ff0000" type="multi" horizrotatetext="0" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <segment length="-9" orientation="vertical"/>
+                <segment length="-1" orientation="vertical"/>
+                <segment length="19" orientation="horizontal"/>
+                <segment length="-20" orientation="vertical"/>
+                <segment length="-9" orientation="horizontal"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="-40" x="110" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="48" terminal2="{40077d9a-942a-4a3a-a58a-5e1381cc2efa}" function="" num="_" element2="{bea1b9b4-da22-401a-8e69-4875806a97ae}" color="#ff0000" type="multi" horizrotatetext="0" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <segment length="-9" orientation="vertical"/>
+                <segment length="-1" orientation="vertical"/>
+                <segment length="19" orientation="horizontal"/>
+                <segment length="-20" orientation="vertical"/>
+                <segment length="-9" orientation="horizontal"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="0" x="0" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="{b51e5fc9-9fd8-4662-bde4-86b94aa4c095}" terminal2="51" function="" num="_" color="#ff0000" type="multi" horizrotatetext="0" element1="{eeb53fbe-192c-49d1-8635-31f1d86d6cae}" userx="620" color2="#000000" usery="310" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <segment length="7" orientation="vertical"/>
+                <segment length="19" orientation="vertical"/>
+                <segment length="100" orientation="horizontal"/>
+                <segment length="-182" orientation="vertical"/>
+                <segment length="330" orientation="horizontal"/>
+                <segment length="-241" orientation="vertical"/>
+                <segment length="-20" orientation="horizontal"/>
+                <segment length="7" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="-40" x="110" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="30" terminal2="52" function="" num="_" type="multi" horizrotatetext="0" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <segment length="9" orientation="vertical"/>
+                <segment length="40" orientation="horizontal"/>
+                <segment length="-58" orientation="vertical"/>
+                <segment length="30" orientation="horizontal"/>
+                <segment length="9" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="0" x="0" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="{b51e5fc9-9fd8-4662-bde4-86b94aa4c095}" terminal2="24" function="" num="_" color="#ff0000" type="multi" horizrotatetext="0" element1="{ee0b9858-240b-4ea3-a133-2fd855c6296b}" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <segment length="9" orientation="vertical"/>
+                <segment length="11" orientation="vertical"/>
+                <segment length="190" orientation="horizontal"/>
+                <segment length="-129" orientation="vertical"/>
+                <segment length="-20" orientation="horizontal"/>
+                <segment length="9" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="0" x="0" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="{b51e5fc9-9fd8-4662-bde4-86b94aa4c095}" terminal2="82" function="" num="_" color="#ff0000" type="multi" horizrotatetext="0" element1="{d4763ce4-814d-42f6-b838-cfecf13f070a}" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <segment length="7" orientation="vertical"/>
+                <segment length="39" orientation="vertical"/>
+                <segment length="110" orientation="horizontal"/>
+                <segment length="-172" orientation="vertical"/>
+                <segment length="370" orientation="horizontal"/>
+                <segment length="-271" orientation="vertical"/>
+                <segment length="-10" orientation="horizontal"/>
+                <segment length="7" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="0" x="0" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="{b51e5fc9-9fd8-4662-bde4-86b94aa4c095}" terminal2="25" function="" num="_" type="multi" horizrotatetext="0" element1="{5c45bb1d-9e6a-4959-98c2-1eccf5be2802}" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <segment length="9" orientation="vertical"/>
+                <segment length="130" orientation="horizontal"/>
+                <segment length="-118" orientation="vertical"/>
+                <segment length="30" orientation="horizontal"/>
+                <segment length="9" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="0" x="0" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="{b51e5fc9-9fd8-4662-bde4-86b94aa4c095}" terminal2="49" function="" num="_" type="multi" horizrotatetext="0" element1="{68fe6a03-9152-485c-8f48-cb2738e1e302}" userx="640" color2="#000000" usery="650" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <segment length="9" orientation="vertical"/>
+                <segment length="21" orientation="vertical"/>
+                <segment length="200" orientation="horizontal"/>
+                <segment length="-139" orientation="vertical"/>
+                <segment length="20" orientation="horizontal"/>
+                <segment length="9" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="-40" x="270" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="51" terminal2="{40077d9a-942a-4a3a-a58a-5e1381cc2efa}" function="" num="_" element2="{2ad02004-0d1b-47e1-ac12-c88f8dd7a692}" color="#ff0000" type="multi" horizrotatetext="0" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="0" x="0" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="85" terminal2="{b1c4ba1a-59d4-486a-8a61-255764b8f0b3}" function="" num="_" element2="{fcd2f833-ada7-4afc-b656-b9cf9905053b}" type="multi" horizrotatetext="0" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <segment length="-9" orientation="horizontal"/>
+                <segment length="-25.5" orientation="vertical"/>
+                <segment length="199" orientation="horizontal"/>
+                <segment length="87.5" orientation="vertical"/>
+                <segment length="160" orientation="horizontal"/>
+                <segment length="28.5" orientation="vertical"/>
+                <segment length="11.5" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="0" x="0" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="73" terminal2="70" function="" num="_" color="#0000ff" type="multi" horizrotatetext="0" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <segment length="9" orientation="horizontal"/>
+                <segment length="28" orientation="horizontal"/>
+                <segment length="37" orientation="vertical"/>
+                <segment length="1" orientation="horizontal"/>
+                <segment length="9" orientation="horizontal"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="0" x="0" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="66" terminal2="{b1c4ba1a-59d4-486a-8a61-255764b8f0b3}" function="" num="_" element2="{8450ef01-db27-456b-9d64-a77aae11c896}" type="multi" horizrotatetext="0" userx="330" color2="#000000" usery="380" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <segment length="-15.6667" orientation="horizontal"/>
+                <segment length="-25.5" orientation="vertical"/>
+                <segment length="182.333" orientation="horizontal"/>
+                <segment length="-12.5" orientation="vertical"/>
+                <segment length="223.333" orientation="horizontal"/>
+                <segment length="8.5" orientation="vertical"/>
+                <segment length="11.5" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="0" x="0" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="69" terminal2="{b1c4ba1a-59d4-486a-8a61-255764b8f0b3}" function="" num="_" element2="{ee0b9858-240b-4ea3-a133-2fd855c6296b}" color="#ff0000" type="multi" horizrotatetext="0" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <segment length="9" orientation="horizontal"/>
+                <segment length="-12" orientation="horizontal"/>
+                <segment length="-21" orientation="vertical"/>
+                <segment length="0" orientation="horizontal"/>
+                <segment length="0" orientation="horizontal"/>
+                <segment length="270" orientation="horizontal"/>
+                <segment length="61" orientation="vertical"/>
+                <segment length="9" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="0" x="0" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="6" terminal2="95" function="" num="_" color="#0000ff" type="multi" horizrotatetext="0" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <segment length="9" orientation="horizontal"/>
+                <segment length="48" orientation="horizontal"/>
+                <segment length="89" orientation="vertical"/>
+                <segment length="-99" orientation="horizontal"/>
+                <segment length="38" orientation="vertical"/>
+                <segment length="9" orientation="horizontal"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor condsize="2" onetextperfolio="0" numsize="7" displaytext="1" conductor_section="" dash-size="2" vertirotatetext="270" y="0" x="0" conductor_color="" horizontal-alignment="AlignBottom" formula="" terminal1="88" terminal2="{b1c4ba1a-59d4-486a-8a61-255764b8f0b3}" function="" num="_" element2="{021f32e4-e8f8-46c9-827b-ee36c5c51fcb}" color="#ff0000" type="multi" horizrotatetext="0" color2="#000000" vertical-alignment="AlignRight" cable="" bus="" tension_protocol="" text_color="#000000" bicolor="false" freezeLabel="false">
+                <segment length="9" orientation="horizontal"/>
+                <segment length="58" orientation="horizontal"/>
+                <segment length="69" orientation="vertical"/>
+                <segment length="180" orientation="horizontal"/>
+                <segment length="17.6667" orientation="vertical"/>
+                <segment length="12.3333" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+        </conductors>
+        <inputs>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>cover with &amp;quot;panel enable&amp;quot; switched and bypass diodes&lt;/p>&lt;/body>&lt;/html>" x="620" y="30"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="90" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>- panel negative&lt;/p>&lt;/body>&lt;/html>" x="880" y="430"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:6pt; font-weight:600;&quot;>3/4&lt;/span>&lt;/p>&lt;/body>&lt;/html>" x="440" y="110"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:16pt; font-weight:600;&quot;>+&lt;/span>&lt;/p>&lt;/body>&lt;/html>" x="290" y="350"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:7pt;&quot;>power out&lt;/span>&lt;/p>&lt;/body>&lt;/html>" x="240" y="360"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>bypass diode&lt;/p>&lt;/body>&lt;/html>" x="930" y="530"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:16pt; font-weight:600;&quot;>#9&lt;/span>&lt;/p>&lt;/body>&lt;/html>" x="40" y="480"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="90" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>+ panel positive&lt;/p>&lt;/body>&lt;/html>" x="970" y="430"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>to next&lt;br />panel's&lt;br />switch&lt;/p>&lt;/body>&lt;/html>" x="970" y="590"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:7pt;&quot;>3/4&lt;/span>&lt;/p>&lt;/body>&lt;/html>" x="640" y="120"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:16pt; font-weight:600;&quot;>#5&lt;/span>&lt;/p>&lt;/body>&lt;/html>" x="40" y="360"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:16pt; font-weight:600;&quot;>#1&lt;/span>&lt;/p>&lt;/body>&lt;/html>" x="40" y="120"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:16pt; font-weight:600;&quot;>#4&lt;/span>&lt;/p>&lt;/body>&lt;/html>" x="160" y="200"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:16pt; font-weight:600;&quot;>#3&lt;/span>&lt;/p>&lt;/body>&lt;/html>" x="40" y="240"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:16pt; font-weight:600;&quot;>#10&lt;/span>&lt;/p>&lt;/body>&lt;/html>" x="110" y="520"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:7pt;&quot;>1/2&lt;/span>&lt;/p>&lt;/body>&lt;/html>" x="560" y="120"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:16pt; font-weight:600;&quot;>-&lt;/span>&lt;/p>&lt;/body>&lt;/html>" x="230" y="350"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:7pt;&quot;>5/6&lt;/span>&lt;/p>&lt;/body>&lt;/html>" x="720" y="120"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:7pt;&quot;>9/10&lt;/span>&lt;/p>&lt;/body>&lt;/html>" x="880" y="120"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:7pt;&quot;>7/8&lt;/span>&lt;/p>&lt;/body>&lt;/html>" x="800" y="120"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:6pt; font-weight:600;&quot;>1/2&lt;/span>&lt;/p>&lt;/body>&lt;/html>" x="390" y="110"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>from prev&lt;br />panel's&lt;br />switch&lt;/p>&lt;/body>&lt;/html>" x="780" y="590"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:16pt; font-weight:600;&quot;>#2&lt;/span>&lt;/p>&lt;/body>&lt;/html>" x="160" y="70"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:6pt; font-weight:600;&quot;>7/8&lt;/span>&lt;/p>&lt;/body>&lt;/html>" x="400" y="380"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:6pt; font-weight:600;&quot;>9/10&lt;/span>&lt;/p>&lt;/body>&lt;/html>" x="450" y="410"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:6pt; font-weight:600;&quot;>GND&lt;/span>&lt;/p>&lt;/body>&lt;/html>" x="570" y="250"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:6pt; font-weight:600;&quot;>GND&lt;/span>&lt;/p>&lt;/body>&lt;/html>" x="250" y="440"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:6pt; font-weight:600;&quot;>GND&lt;/span>&lt;/p>&lt;/body>&lt;/html>" x="460" y="320"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:6pt; font-weight:600;&quot;>5/6&lt;/span>&lt;/p>&lt;/body>&lt;/html>" x="360" y="410"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:16pt; font-weight:600;&quot;>#6&lt;/span>&lt;/p>&lt;/body>&lt;/html>" x="120" y="380"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:6pt; font-weight:600;&quot;>GND&lt;/span>&lt;/p>&lt;/body>&lt;/html>" x="360" y="110"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;span style=&quot; font-size:6pt; font-weight:600;&quot;>GND&lt;/span>&lt;/p>&lt;/body>&lt;/html>" x="260" y="160"/>
+            <input font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:0; font-style:normal;&quot;>&#xa;&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>&lt;br />&lt;/p>&lt;/body>&lt;/html>" x="662.078" y="478.093"/>
+        </inputs>
+        <shapes>
+            <shape x2="900" is_movable="1" x1="900" z="28" y1="280" type="Line" y2="150" closed="0">
+                <pen style="SolidLine" widthF="2" color="#ff0000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape x2="500" is_movable="1" x1="200" z="-3" y1="110" type="Rectangle" rx="0" y2="510" closed="0" ry="0">
+                <pen style="SolidLine" widthF="1" color="#000000"/>
+                <brush style="SolidPattern" color="#e6e6e6"/>
+            </shape>
+            <shape x2="440" is_movable="1" x1="440" z="0" y1="350" type="Rectangle" rx="0" y2="350" closed="0" ry="0">
+                <pen style="SolidLine" widthF="1" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape x2="290" is_movable="1" x1="250" z="21" y1="280" type="Rectangle" rx="0" y2="360" closed="0" ry="0">
+                <pen style="SolidLine" widthF="1" color="#ffffff"/>
+                <brush style="SolidPattern" color="#ffffff"/>
+            </shape>
+            <shape x2="440" is_movable="1" x1="440" z="0" y1="340" type="Rectangle" rx="0" y2="340" closed="0" ry="0">
+                <pen style="SolidLine" widthF="1" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape x2="560" is_movable="1" x1="560" z="0" y1="90" type="Rectangle" rx="0" y2="90" closed="0" ry="0">
+                <pen style="SolidLine" widthF="1" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape x2="650" is_movable="1" x1="890" z="24" y1="410" type="Line" y2="410" closed="0">
+                <pen style="SolidLine" widthF="2.6" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape x2="930" is_movable="1" x1="930" z="24" y1="440" type="Line" y2="420" closed="0">
+                <pen style="SolidLine" widthF="2.6" color="#ff0000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape x2="890" is_movable="1" x1="890" z="24" y1="440" type="Line" y2="410" closed="0">
+                <pen style="SolidLine" widthF="2.6" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape x2="600" is_movable="1" x1="560" z="16" y1="110" type="Rectangle" rx="0" y2="150" closed="0" ry="0">
+                <pen style="SolidLine" widthF="1" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape x2="950" is_movable="1" x1="530" z="0" y1="60" type="Rectangle" rx="0" y2="360" closed="0" ry="0">
+                <pen style="SolidLine" widthF="1" color="#00ff7f"/>
+                <brush style="SolidPattern" color="#e6ffe6"/>
+            </shape>
+            <shape x2="760" is_movable="1" x1="720" z="16" y1="110" type="Rectangle" rx="0" y2="150" closed="0" ry="0">
+                <pen style="SolidLine" widthF="1" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape x2="840" is_movable="1" x1="800" z="16" y1="110" type="Rectangle" rx="0" y2="150" closed="0" ry="0">
+                <pen style="SolidLine" widthF="1" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape x2="680" is_movable="1" x1="640" z="16" y1="110" type="Rectangle" rx="0" y2="150" closed="0" ry="0">
+                <pen style="SolidLine" widthF="1" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape x2="400" is_movable="1" x1="400" z="0" y1="190" type="Line" y2="190" closed="0">
+                <pen style="SolidLine" widthF="1" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape x2="400" is_movable="1" x1="400" z="0" y1="190" type="Line" y2="190" closed="0">
+                <pen style="SolidLine" widthF="1" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape x2="280" is_movable="1" x1="280" z="28" y1="290" type="Line" y2="280" closed="0">
+                <pen style="SolidLine" widthF="2" color="#ff0000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape x2="930" is_movable="1" x1="890" z="24" y1="560" type="Rectangle" rx="0" y2="600" closed="0" ry="0">
+                <pen style="SolidLine" widthF="1" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape x2="1030" is_movable="1" x1="770" z="-1" y1="400" type="Rectangle" rx="0" y2="650" closed="0" ry="0">
+                <pen style="SolidLine" widthF="1" color="#55ffff"/>
+                <brush style="SolidPattern" color="#ecffff"/>
+            </shape>
+            <shape x2="260" is_movable="1" x1="260" z="26" y1="270" type="Line" y2="290" closed="0">
+                <pen style="SolidLine" widthF="2" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape x2="920" is_movable="1" x1="880" z="16" y1="110" type="Rectangle" rx="0" y2="150" closed="0" ry="0">
+                <pen style="SolidLine" widthF="1" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape x2="640" is_movable="1" x1="640" z="0" y1="420" type="Ellipse" y2="420" closed="0">
+                <pen style="SolidLine" widthF="1" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape x2="550" is_movable="1" x1="550" z="26" y1="100" type="Line" y2="270" closed="0">
+                <pen style="SolidLine" widthF="2" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape x2="570" is_movable="1" x1="560" z="0" y1="260" type="Ellipse" y2="270" closed="0">
+                <pen style="SolidLine" widthF="4" color="#c6c600"/>
+                <brush style="SolidPattern" color="#f5f500"/>
+            </shape>
+            <shape x2="650" is_movable="1" x1="650" z="24" y1="440" type="Line" y2="410" closed="0">
+                <pen style="SolidLine" widthF="2.6" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape x2="260" is_movable="1" x1="250" z="0" y1="460" type="Ellipse" y2="470" closed="0">
+                <pen style="SolidLine" widthF="4" color="#c6c600"/>
+                <brush style="SolidPattern" color="#f5f500"/>
+            </shape>
+            <shape x2="530" is_movable="1" x1="430" z="26" y1="350" type="Line" y2="320" closed="0">
+                <pen style="SolidLine" widthF="2" color="#00ff7f"/>
+                <brush style="SolidPattern" color="#f5f500"/>
+            </shape>
+            <shape x2="340" is_movable="1" x1="340" z="26" y1="460" type="Line" y2="270" closed="0">
+                <pen style="SolidLine" widthF="2" color="#c3c609"/>
+                <brush style="SolidPattern" color="#f5f500"/>
+            </shape>
+            <shape x2="280" is_movable="1" x1="900" z="28" y1="280" type="Line" y2="280" closed="0">
+                <pen style="SolidLine" widthF="2" color="#ff0000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape x2="460" is_movable="1" x1="450" z="0" y1="320" type="Ellipse" y2="330" closed="0">
+                <pen style="SolidLine" widthF="4" color="#c6c600"/>
+                <brush style="SolidPattern" color="#f5f500"/>
+            </shape>
+            <shape x2="260" is_movable="1" x1="260" z="26" y1="260" type="Line" y2="160" closed="0">
+                <pen style="SolidLine" widthF="2" color="#c3c609"/>
+                <brush style="SolidPattern" color="#f5f500"/>
+            </shape>
+            <shape x2="260" is_movable="1" x1="570" z="26" y1="260" type="Line" y2="260" closed="0">
+                <pen style="SolidLine" widthF="2" color="#c3c609"/>
+                <brush style="SolidPattern" color="#f5f500"/>
+            </shape>
+            <shape x2="390" is_movable="1" x1="390" z="26" y1="260" type="Line" y2="210" closed="0">
+                <pen style="SolidLine" widthF="2" color="#c3c609"/>
+                <brush style="SolidPattern" color="#f5f500"/>
+            </shape>
+            <shape x2="760" is_movable="1" x1="930" z="24" y1="420" type="Line" y2="420" closed="0">
+                <pen style="SolidLine" widthF="2.6" color="#ff0000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape x2="260" is_movable="1" x1="550" z="26" y1="270" type="Line" y2="270" closed="0">
+                <pen style="SolidLine" widthF="2" color="#000000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape x2="260" is_movable="1" x1="250" z="0" y1="160" type="Ellipse" y2="170" closed="0">
+                <pen style="SolidLine" widthF="4" color="#c6c600"/>
+                <brush style="SolidPattern" color="#f5f500"/>
+            </shape>
+            <shape x2="450" is_movable="1" x1="450" z="26" y1="330" type="Line" y2="260" closed="0">
+                <pen style="SolidLine" widthF="2" color="#c3c609"/>
+                <brush style="SolidPattern" color="#f5f500"/>
+            </shape>
+            <shape x2="250" is_movable="1" x1="340" z="26" y1="460" type="Line" y2="460" closed="0">
+                <pen style="SolidLine" widthF="2" color="#c3c609"/>
+                <brush style="SolidPattern" color="#f5f500"/>
+            </shape>
+            <shape x2="430" is_movable="1" x1="300" z="0" y1="280" type="Rectangle" rx="0" y2="360" closed="0" ry="0">
+                <pen style="SolidLine" widthF="1" color="#00ff7f"/>
+                <brush style="Dense3Pattern" color="#e6ffe6"/>
+            </shape>
+            <shape x2="760" is_movable="1" x1="760" z="24" y1="530" type="Line" y2="420" closed="0">
+                <pen style="SolidLine" widthF="2.6" color="#ff0000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+            <shape x2="760" is_movable="1" x1="680" z="24" y1="530" type="Line" y2="530" closed="0">
+                <pen style="SolidLine" widthF="2.6" color="#ff0000"/>
+                <brush style="NoBrush" color="#000000"/>
+            </shape>
+        </shapes>
+    </diagram>
+    <collection>
+        <category name="import">
+            <names>
+                <name lang="fr">Éléments importés</name>
+                <name lang="pt">elementos importados</name>
+                <name lang="ja">インバートされた要素</name>
+                <name lang="en">Imported elements</name>
+                <name lang="uk">Імпортовані елементи</name>
+                <name lang="da">Importerede elementer</name>
+                <name lang="de">Importierte elemente</name>
+                <name lang="nl">Elementen geïmporteerd</name>
+                <name lang="hr">Uvezeni elementi</name>
+                <name lang="es">Elementos importados</name>
+                <name lang="pl">Elementy importowane</name>
+                <name lang="ru">Импортированные элементы</name>
+                <name lang="ca">Elements importats</name>
+                <name lang="cs">Zavedené prvky</name>
+                <name lang="ro">Elemente importate</name>
+                <name lang="tr">İthal öğeler</name>
+                <name lang="it">Elementi importati</name>
+                <name lang="sl">Uvoženi elementi</name>
+                <name lang="el">Εισηγμένα στοιχεία</name>
+            </names>
+            <category name="60_energy">
+                <names>
+                    <name lang="da">Energi teknik</name>
+                    <name lang="es">Energía</name>
+                    <name lang="en">Energy</name>
+                    <name lang="pl">Energia</name>
+                    <name lang="it">Energia</name>
+                    <name lang="de">Energietechnik</name>
+                    <name lang="fr">Energie</name>
+                    <name lang="ja">エネルギー</name>
+                    <name lang="ar">طاقة</name>
+                    <name lang="cs">Energie</name>
+                    <name lang="el">Ενέργεια</name>
+                    <name lang="nl">Energie</name>
+                    <name lang="ru">Сантехника</name>
+                </names>
+                <category name="11_water">
+                    <names>
+                        <name lang="da">VVS teknik</name>
+                        <name lang="es">Agua</name>
+                        <name lang="en">Water</name>
+                        <name lang="pl">Instalacje wodne</name>
+                        <name lang="it">Acqua</name>
+                        <name lang="de">Wasser</name>
+                        <name lang="fr">Eaux</name>
+                        <name lang="ja">水</name>
+                        <name lang="el">Νερό</name>
+                        <name lang="cs">Voda</name>
+                    </names>
+                    <category name="01_Termicas-Fluidos2_Rafa">
+                        <names>
+                            <name lang="ca">Tèrmiques-Fluids</name>
+                            <name lang="es">Térmicas-Fluidos</name>
+                            <name lang="en">Thermal-Fluids</name>
+                            <name lang="it">Termica Fluidi</name>
+                            <name lang="fr">Thermique-fluide</name>
+                        </names>
+                        <category name="Solar-termica">
+                            <names>
+                                <name lang="ca">SOLAR TÈRMICA</name>
+                                <name lang="es">Solar Térmica</name>
+                                <name lang="en">Solar thermal</name>
+                                <name lang="fr">Thermique Solaire</name>
+                            </names>
+                            <element name="captador-solar-inclid.elmt">
+                                <definition height="90" version="0.4" type="element" hotspot_x="35" hotspot_y="36" link_type="simple" width="80">
+                                    <uuid uuid="{53CF8139-812C-49EC-A9D1-A0A73B39F254}"/>
+                                    <names>
+                                        <name lang="es">Captador solar terraza 2</name>
+                                        <name lang="en">terrace solar capturator 2</name>
+                                        <name lang="ca">Captador solar terrassa 2</name>
+                                        <name lang="fr">Capteur solaire incliné 2</name>
+                                    </names>
+                                    <informations>Rafael Ferrando.
+Mantenimiento de Instalaciones Térmicas</informations>
+                                    <description>
+                                        <line x2="-17" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-31" antialias="false" y1="18" length2="1.5" end1="none" y2="11" end2="none" length1="1.5"/>
+                                        <polygon x2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="39" antialias="false" y1="30" x4="12" y3="-14" x5="39" y5="30" y2="-30" closed="false" x3="-27" y4="46"/>
+                                        <polygon x2="-24" style="line-style:normal;line-weight:normal;filling:black;color:black" x1="-1" antialias="false" y1="-27" x4="36" y3="43" x5="-1" y5="-27" y2="-13" x3="12" y4="29"/>
+                                        <polygon x2="8" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="12" antialias="false" y1="46" x4="-27" y3="-14" y2="46" closed="false" x3="-31" y4="-14"/>
+                                        <polygon x2="-4" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-31" antialias="false" y1="-14" y3="-30" y2="-30" closed="false" x3="0"/>
+                                        <polygon x2="-33" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-33" antialias="false" y1="-14" x4="-30.8" y3="46.648" y2="46.648" closed="false" x3="-30.8" y4="-10.2"/>
+                                        <polygon x2="-33" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-31" antialias="false" y1="-14" x4="38" y3="49" x5="38" y5="31" y2="-14" closed="false" x3="8" y4="31"/>
+                                        <polygon x2="-4.4" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-30.05" antialias="false" y1="46" x4="-30.05" y3="28.4454" x5="-31" y5="43.2282" y2="30.2933" closed="false" x3="-5.35" y4="43.2282"/>
+                                        <line x2="-17" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-31" antialias="false" y1="19" length2="1.5" end1="none" y2="12" end2="none" length1="1.5"/>
+                                        <polygon x2="-8" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-33" antialias="false" y1="-14" x4="-6" y3="-29" y2="-29" closed="false" x3="-6" y4="-29"/>
+                                        <line x2="10" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="8" antialias="false" y1="46" length2="1.5" end1="none" y2="48" end2="none" length1="1.5"/>
+                                        <input tagg="label" size="6" rotate="true" text="_" x="-24" y="-33.5"/>
+                                        <terminal orientation="w" x="-30" y="-12"/>
+                                        <terminal orientation="w" x="5" y="45"/>
+                                        <terminal orientation="e" x="3" y="-29"/>
+                                        <terminal orientation="e" x="40" y="29"/>
+                                    </description>
+                                </definition>
+                            </element>
+                        </category>
+                    </category>
+                </category>
+            </category>
+            <category name="10_electric">
+                <names>
+                    <name lang="da">Elektrisk</name>
+                    <name lang="es">Eléctrica</name>
+                    <name lang="pl">Elektrotechnika</name>
+                    <name lang="it">Elettrica</name>
+                    <name lang="en">Electric</name>
+                    <name lang="de">Elektrik</name>
+                    <name lang="fr">Electrique</name>
+                    <name lang="ja">電気</name>
+                    <name lang="el">Ηλεκτρικά</name>
+                    <name lang="ru">Электротехника</name>
+                    <name lang="nl">Elektrotechniek</name>
+                    <name lang="cs">Elektrotechnika</name>
+                </names>
+                <category name="20_manufacturers_articles">
+                    <names>
+                        <name lang="da">Producent produkter</name>
+                        <name lang="es">Articulos de fabricantes</name>
+                        <name lang="pl">Urządzenia producentów</name>
+                        <name lang="it">Marchi produttori</name>
+                        <name lang="en">Manufacturers articles</name>
+                        <name lang="de">Herstellerartikel</name>
+                        <name lang="fr">Articles constructeurs</name>
+                        <name lang="ja">製品</name>
+                        <name lang="ru">База изделий производителей</name>
+                        <name lang="el">Κατασκευαστές υλικού</name>
+                        <name lang="cs">Tovární díly</name>
+                    </names>
+                    <category name="wago">
+                        <names>
+                            <name lang="da">WAGO Denmark</name>
+                            <name lang="hu">WAGO Hungá¡ria KFT</name>
+                            <name lang="sv">WAGO Sverige</name>
+                            <name lang="cn">WAGO Electronic</name>
+                            <name lang="en">WAGO Limited</name>
+                            <name lang="pl">WAGO ELWAG</name>
+                            <name lang="de">WAGO</name>
+                            <name lang="fr">WAGO Contact</name>
+                            <name lang="no">WAGO Norge</name>
+                            <name lang="cs">WAGO Elektro</name>
+                            <name lang="nl">WAGO Nederland</name>
+                            <name lang="ch">WAGO Contact</name>
+                        </names>
+                        <category name="02_front">
+                            <names>
+                                <name lang="en">Front-View</name>
+                                <name lang="de">Front-Ansichten</name>
+                                <name lang="fr">Vue de face</name>
+                                <name lang="cs">Náhled</name>
+                            </names>
+                            <category name="0000_accessories">
+                                <names>
+                                    <name lang="en">various accessories</name>
+                                    <name lang="de">diverses Zubehör</name>
+                                    <name lang="fr">divers accessoires</name>
+                                    <name lang="cs">různé doplňky</name>
+                                </names>
+                                <category name="0001_mounting-rails">
+                                    <names>
+                                        <name lang="en">Mounting rails</name>
+                                        <name lang="de">Tragschienen</name>
+                                        <name lang="fr">Rail de montage</name>
+                                        <name lang="cs">Montážní lišta</name>
+                                    </names>
+                                    <element name="0003_din-rail_ts35_cu_0100mm.elmt">
+                                        <definition height="80" version="0.90" type="element" hotspot_x="105" hotspot_y="39" link_type="thumbnail" width="230">
+                                            <uuid uuid="{d589a607-7575-41b1-bfe5-dd8ee948d40d}"/>
+                                            <names>
+                                                <name lang="en">DIN-Rail TS35 Cu 100 mm</name>
+                                                <name lang="de">Tragschiene TS35 Cu 100 mm</name>
+                                                <name lang="fr">DIN-Rail TS35 Cu 100 mm</name>
+                                                <name lang="cs">DIN-Rail TS35 Cu 100 mm</name>
+                                            </names>
+                                            <kindInformations/>
+                                            <elementInformations>
+                                                <elementInformation show="1" name="manufacturer">WAGO</elementInformation>
+                                                <elementInformation show="1" name="designation">210-198</elementInformation>
+                                                <elementInformation show="1" name="description">DIN-Rail TS35 Cu 100 mm</elementInformation>
+                                            </elementInformations>
+                                            <informations>Author: plc-user for QElectroTech
+License:see https://qelectrotech.org/wiki_new/doc/elements_license
+    </informations>
+                                            <description>
+                                                <rect height="70" style="line-style:normal;line-weight:thin;filling:HTMLOrangeDarkOrange;color:black" antialias="false" rx="0" x="-100" width="220" y="-34" ry="0"/>
+                                                <rect height="50" style="line-style:normal;line-weight:thin;filling:HTMLOrangeDarkOrange;color:black" antialias="false" rx="0" x="-100" width="220" y="-24" ry="0"/>
+                                                <line x2="120" style="line-style:dashdotted;line-weight:thin;filling:none;color:black" x1="-100" antialias="false" y1="0" length2="1.5" end1="none" y2="0" end2="none" length1="1.5"/>
+                                                <text font="Sans Serif,9,-1,5,50,0,0,0,0,0" color="#e66100" rotation="0" text="TS35 - 110mm" x="-88" y="24"/>
+                                            </description>
+                                        </definition>
+                                    </element>
+                                    <element name="0003_din-rail_ts35_cu_0200mm.elmt">
+                                        <definition height="80" version="0.90" type="element" hotspot_x="205" hotspot_y="40" link_type="thumbnail" width="410">
+                                            <uuid uuid="{122aa182-5f96-4220-8bfe-e66d548f5db6}"/>
+                                            <names>
+                                                <name lang="en">DIN-Rail TS35 Cu 200 mm</name>
+                                                <name lang="fr">DIN-Rail TS35 Cu 200 mm</name>
+                                                <name lang="de">Tragschiene TS35 Cu 200 mm</name>
+                                                <name lang="cs">DIN-Rail TS35 Cu 200 mm</name>
+                                            </names>
+                                            <kindInformations/>
+                                            <elementInformations>
+                                                <elementInformation show="1" name="manufacturer">WAGO</elementInformation>
+                                                <elementInformation show="1" name="designation">210-198</elementInformation>
+                                                <elementInformation show="1" name="description">DIN-Rail TS35 Cu 200 mm</elementInformation>
+                                            </elementInformations>
+                                            <informations>Author: plc-user for QElectroTech
+License:see https://qelectrotech.org/wiki_new/doc/elements_license
+    </informations>
+                                            <description>
+                                                <rect height="70" style="line-style:normal;line-weight:thin;filling:HTMLOrangeDarkOrange;color:black" antialias="false" rx="0" x="-190" width="380" y="-35" ry="0"/>
+                                                <rect height="50" style="line-style:normal;line-weight:thin;filling:HTMLOrangeDarkOrange;color:black" antialias="false" rx="0" x="-190" width="380" y="-25" ry="0"/>
+                                                <line x2="200" style="line-style:dashdotted;line-weight:thin;filling:none;color:black" x1="-200" antialias="false" y1="0" length2="1.5" end1="none" y2="0" end2="none" length1="1.5"/>
+                                                <text font="Sans Serif,9,-1,5,50,0,0,0,0,0" color="#e66100" rotation="0" text="TS35 - 190mm" x="-188" y="23"/>
+                                            </description>
+                                        </definition>
+                                    </element>
+                                </category>
+                            </category>
+                        </category>
+                    </category>
+                </category>
+                <category name="10_allpole">
+                    <names>
+                        <name lang="da">Flere ledere</name>
+                        <name lang="hu">Többvonalas szimbólumok</name>
+                        <name lang="es">Multifilar</name>
+                        <name lang="pl">Schematy wieloliniowe</name>
+                        <name lang="it">Multifilare</name>
+                        <name lang="en">All-pole</name>
+                        <name lang="fr">Multifilaire</name>
+                        <name lang="de">Allpolig</name>
+                        <name lang="ja">複線</name>
+                        <name lang="cs">Vícežilový</name>
+                        <name lang="el">Πολυγραμμικό</name>
+                        <name lang="nl">Veel polig</name>
+                        <name lang="ru">Многополюсные</name>
+                    </names>
+                    <category name="130_terminals_terminal_strips">
+                        <names>
+                            <name lang="da">Klemmer og klemmerækker</name>
+                            <name lang="hu">Sorkapcsok</name>
+                            <name lang="es">Terminales</name>
+                            <name lang="en">Terminals and terminal strips</name>
+                            <name lang="pl">Złącza i zaciski</name>
+                            <name lang="it">Terminali</name>
+                            <name lang="de">Klemmen und Klemmleisten</name>
+                            <name lang="fr">Bornes et borniers</name>
+                            <name lang="ja">端子と端子台</name>
+                            <name lang="ru">Клеммы и клеммники</name>
+                            <name lang="ar">طرفيات توصيل</name>
+                            <name lang="cs">Svorky</name>
+                            <name lang="el">Ακροδέκτες και σειρές ακροδεκτών</name>
+                            <name lang="nl">Klemmenlijst</name>
+                            <name lang="pt">Terminais</name>
+                        </names>
+                        <category name="90_terminal_strips_diagram">
+                            <names>
+                                <name lang="da">Klemmerækker</name>
+                                <name lang="hu">Sorkapocs ábrák</name>
+                                <name lang="es">Clemas o tira de terminales</name>
+                                <name lang="en">Terminal strips diagram</name>
+                                <name lang="it">Schema delle morsettiere</name>
+                                <name lang="pl">Schemat listw zaciskowych</name>
+                                <name lang="fr">Plans de borniers</name>
+                                <name lang="de">Klemmenanschlusspläne</name>
+                                <name lang="cs">Výkres svorkovnic</name>
+                            </names>
+                            <element name="90-10-0121.elmt">
+                                <definition height="90" version="0.5" type="element" hotspot_x="15" hotspot_y="44" link_type="simple" width="30">
+                                    <uuid uuid="{da19301b-f6e7-478f-a6dd-eb72e497883b}"/>
+                                    <names>
+                                        <name lang="fr">Borne (terre)</name>
+                                        <name lang="de">Klemme (Erdung)</name>
+                                        <name lang="en">Terminal (Grounding)</name>
+                                        <name lang="es">Clema (Aterrizada)</name>
+                                        <name lang="pl">Zacisk uziemiający</name>
+                                        <name lang="cs">Svorka zemnící</name>
+                                        <name lang="hu">Sorkapocs földelő</name>
+                                    </names>
+                                    <informations/>
+                                    <description>
+                                        <input tagg="label" size="9" rotate="true" rotation="270" text="" x="0" y="14"/>
+                                        <rect height="80" style="line-style:normal;line-weight:hight;filling:none;color:black" antialias="false" x="-10" width="20" y="-40"/>
+                                        <rect height="24" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" x="-8" width="16" y="-12"/>
+                                        <line x2="1" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="-1" antialias="false" y1="25" length2="1.5" end1="none" y2="25" end2="none" length1="1.5"/>
+                                        <line x2="3" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="-3" antialias="false" y1="23" length2="1.5" end1="none" y2="23" end2="none" length1="1.5"/>
+                                        <line x2="5" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="-5" antialias="false" y1="21" length2="1.5" end1="none" y2="21" end2="none" length1="1.5"/>
+                                        <line x2="0" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="0" antialias="false" y1="21" length2="1.5" end1="none" y2="16" end2="none" length1="1.5"/>
+                                        <terminal orientation="s" x="0" y="40"/>
+                                        <terminal orientation="n" x="0" y="-40"/>
+                                    </description>
+                                </definition>
+                            </element>
+                            <element name="90-10-0111.elmt">
+                                <definition height="90" version="0.90" type="element" hotspot_x="8" hotspot_y="44" link_type="simple" width="20">
+                                    <uuid uuid="{fbd4078e-bbbf-4e6f-9582-8af1b166ebca}"/>
+                                    <names>
+                                        <name lang="hu">Sorkapocs átmenő</name>
+                                        <name lang="es">Clema (introducción atravesada)</name>
+                                        <name lang="en">Terminal (feed-through)</name>
+                                        <name lang="pl">Zacisk</name>
+                                        <name lang="fr">Borne (continuité)</name>
+                                        <name lang="de">Klemme (Durchgang)</name>
+                                        <name lang="cs">Svorka průchozí</name>
+                                    </names>
+                                    <elementInformations/>
+                                    <informations/>
+                                    <description>
+                                        <dynamic_text uuid="{1790f180-fec9-47b9-a796-ffbf350096e1}" Valignment="AlignTop" z="1" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_from="ElementInfo" text_width="-1" keep_visual_rotation="false" rotation="270" Halignment="AlignLeft" x="-12.5" frame="false" y="14">
+                                            <text/>
+                                            <info_name>label</info_name>
+                                        </dynamic_text>
+                                        <rect height="80" style="line-style:normal;line-weight:hight;filling:none;color:black" antialias="false" rx="0" x="-5" width="14" y="-40" ry="0"/>
+                                        <rect height="24" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" rx="0" x="-4" width="8" y="-12" ry="0"/>
+                                        <circle style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" diameter="6" x="-3" y="17"/>
+                                        <terminal uuid="{b1c4ba1a-59d4-486a-8a61-255764b8f0b3}" type="Generic" name="" orientation="n" x="0" y="-40"/>
+                                        <terminal uuid="{b51e5fc9-9fd8-4662-bde4-86b94aa4c095}" type="Generic" name="" orientation="s" x="0" y="40"/>
+                                    </description>
+                                </definition>
+                            </element>
+                        </category>
+                        <element name="barrette_connexion_f.elmt">
+                            <definition height="40" version="0.3" type="element" hotspot_x="5" hotspot_y="0" width="10">
+                                <uuid uuid="{7499D25C-957E-43F1-8AFE-7E5D0EAE1C89}"/>
+                                <names>
+                                    <name lang="ar">شريط ربط, مُغلق</name>
+                                    <name lang="de">Trennklemme, Lasche geschlossen</name>
+                                    <name lang="en">Terminal strip, closed</name>
+                                    <name lang="it">Barra di connessione, chiusa</name>
+                                    <name lang="fr">Barrette de connexion, fermée</name>
+                                    <name lang="pl">Oddzielacz w stanie zamknięcia</name>
+                                    <name lang="es">Terminal de conexión cerrada</name>
+                                    <name lang="cs">Rozpojovací svorka spojená</name>
+                                    <name lang="hu">Késes áthidaló</name>
+                                </names>
+                                <informations>EN 60617: 03-03-18</informations>
+                                <description>
+                                    <input tagg="label" size="8" rotate="true" text="_" x="4" y="22"/>
+                                    <line x2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" antialias="false" y1="12" length2="1.5" end1="none" y2="28" end2="none" length1="1.5"/>
+                                    <line x2="4" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-4" antialias="false" y1="10" length2="1.5" end1="none" y2="10" end2="none" length1="1.5"/>
+                                    <line x2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" antialias="false" y1="0" length2="1.5" end1="none" y2="10" end2="none" length1="1.5"/>
+                                    <line x2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" antialias="false" y1="30" length2="1.5" end1="none" y2="40" end2="none" length1="1.5"/>
+                                    <line x2="4" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-4" antialias="false" y1="30" length2="1.5" end1="none" y2="30" end2="none" length1="1.5"/>
+                                    <terminal orientation="s" x="0" y="40"/>
+                                    <terminal orientation="n" x="0" y="0"/>
+                                </description>
+                            </definition>
+                        </element>
+                    </category>
+                    <category name="380_signaling_operating">
+                        <names>
+                            <name lang="es">Señalización y comando</name>
+                            <name lang="en">Signaling and operating</name>
+                            <name lang="it">Segnalazione e comando</name>
+                            <name lang="pl">Obwody sterownicze</name>
+                            <name lang="fr">Signalétique et commande</name>
+                            <name lang="de">Melde- und Bedieneinrichtungen</name>
+                            <name lang="ja">信号と操作</name>
+                            <name lang="ru">Сигнализация и управление</name>
+                            <name lang="nl">Signalering en bediening</name>
+                            <name lang="el">Σήμανση και χειρισμός</name>
+                            <name lang="cs">Značení a příkazy</name>
+                        </names>
+                        <category name="21_selector_switches">
+                            <names>
+                                <name lang="es">Interruptor selector</name>
+                                <name lang="en">Selector switches</name>
+                                <name lang="it">Selettori</name>
+                                <name lang="pl">Przełączniki</name>
+                                <name lang="fr">Commutateurs sélecteurs</name>
+                                <name lang="de">Wahlschalter</name>
+                                <name lang="ru">Переключатели</name>
+                                <name lang="nl">schakelaar keuze</name>
+                                <name lang="el">Διακόπτες επιλογής</name>
+                                <name lang="cs">Přepínače, voliče</name>
+                            </names>
+                            <element name="015_inter_2.elmt">
+                                <definition height="50" version="0.3" type="element" hotspot_x="5" hotspot_y="35" width="50">
+                                    <uuid uuid="{DB438035-65C4-4C55-854C-3A5E635C8476}"/>
+                                    <names>
+                                        <name lang="ar">مفتاح بوضعين</name>
+                                        <name lang="de">Wahlschalter 2 Positionen</name>
+                                        <name lang="ru">Переключатель 2-х позиционный</name>
+                                        <name lang="pt">Interruptor 2 posições</name>
+                                        <name lang="el">Διακόπτης 2 θέσεων</name>
+                                        <name lang="en">Switch 2 positions</name>
+                                        <name lang="it">Interruttore a 2 posizioni</name>
+                                        <name lang="fr">Interrupteur 2 positions</name>
+                                        <name lang="pl">Zestyk przełączny przerwowy</name>
+                                        <name lang="es">Interruptor 2 posiciones</name>
+                                        <name lang="cs">Dvoupolohový spínač</name>
+                                        <name lang="nl">WisselContact (NC/NO)</name>
+                                    </names>
+                                    <kindInformations>
+                                        <kindInformation show="1" name="type">commutator</kindInformation>
+                                    </kindInformations>
+                                    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+                                    <description>
+                                        <input tagg="label" size="9" text="_" x="22" y="-7"/>
+                                        <line x2="2" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="9" antialias="true" y1="-13" length2="1.5" end1="none" y2="1" end2="none" length1="1.5"/>
+                                        <circle style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" diameter="3" x="18.5" y="-1.5"/>
+                                        <circle style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" diameter="3" x="8.5" y="-16.5"/>
+                                        <circle style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" diameter="3" x="-1.5" y="-1.5"/>
+                                        <line x2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" antialias="false" y1="2" length2="1.5" end1="none" y2="10" end2="none" length1="1.5"/>
+                                        <line x2="20" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="20" antialias="false" y1="2" length2="1.5" end1="none" y2="10" end2="none" length1="1.5"/>
+                                        <line x2="10" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="10" antialias="false" y1="-17" length2="1.5" end1="none" y2="-30" end2="none" length1="1.5"/>
+                                        <terminal orientation="s" x="0" y="10"/>
+                                        <terminal orientation="s" x="20" y="10"/>
+                                        <terminal orientation="n" x="10" y="-30"/>
+                                    </description>
+                                </definition>
+                            </element>
+                        </category>
+                    </category>
+                    <category name="100_folio_referencing">
+                        <names>
+                            <name lang="da">Ark henvisninger</name>
+                            <name lang="hu">Tervlap hivatkozások</name>
+                            <name lang="es">Referencias</name>
+                            <name lang="en">Folio referencing</name>
+                            <name lang="it">Riferimenti</name>
+                            <name lang="pl">Odsyłacze</name>
+                            <name lang="de">Folienverweise</name>
+                            <name lang="fr">Reports de folio</name>
+                            <name lang="ja">フォリオ参照</name>
+                            <name lang="ru">Точки разрыва</name>
+                            <name lang="ar">إحالات</name>
+                            <name lang="cs">Odkazování listů</name>
+                            <name lang="el">Αναφορές σελίδας</name>
+                            <name lang="nl">Referenties</name>
+                        </names>
+                        <element name="02going_arrow.elmt">
+                            <definition height="20" version="0.80" type="element" hotspot_x="21" hotspot_y="10" link_type="next_report" width="30">
+                                <uuid uuid="{2e596a05-ef45-4895-b826-942d28c2d038}"/>
+                                <names>
+                                    <name lang="de">Nächste Folie</name>
+                                    <name lang="ar">الصفحة التالية</name>
+                                    <name lang="fr">Folio suivant</name>
+                                    <name lang="hu">Elmenő hivatkozás</name>
+                                    <name lang="it">Foglio successivo</name>
+                                    <name lang="el">Επόμενη σελίδα</name>
+                                    <name lang="en">Going arrow</name>
+                                    <name lang="es">Folio siguiente</name>
+                                    <name lang="nl">Referentie volgend</name>
+                                    <name lang="pl">Wyjście adresowe</name>
+                                    <name lang="ru">Следующая страница</name>
+                                    <name lang="cs">Další list</name>
+                                </names>
+                                <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+                                <description>
+                                    <polygon x2="-9" style="line-style:normal;line-weight:normal;filling:black;color:black" x1="-9" antialias="true" y1="-4" y3="0" x4="-9" y2="4" closed="false" x3="2" y4="-4"/>
+                                    <line x2="-12" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-9" antialias="false" y1="0" length2="1.5" end1="none" y2="0" end2="none" length1="1.5"/>
+                                    <dynamic_text uuid="{93888a84-3ffd-438d-acef-5396acba0750}" Valignment="AlignTop" z="3" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_from="ElementInfo" text_width="-1" Halignment="AlignLeft" rotation="0" x="6" frame="false" y="-11.5">
+                                        <text/>
+                                        <info_name>label</info_name>
+                                    </dynamic_text>
+                                    <terminal uuid="{975add6f-4ba5-44af-a4c0-e1f1c2024601}" name="" orientation="w" x="-13" y="0"/>
+                                </description>
+                            </definition>
+                        </element>
+                        <element name="01coming_arrow.elmt">
+                            <definition height="20" version="0.80" type="element" hotspot_x="8" hotspot_y="10" link_type="previous_report" width="30">
+                                <uuid uuid="{994d5b97-25b5-49aa-93ae-c1857ab866ea}"/>
+                                <names>
+                                    <name lang="ar">الصفحة السابقة</name>
+                                    <name lang="ru">Предыдущая страница</name>
+                                    <name lang="es">folio anterior</name>
+                                    <name lang="it">Foglio precedente</name>
+                                    <name lang="de">Vorherige Folie</name>
+                                    <name lang="el">Προηγούμενη σελίδα</name>
+                                    <name lang="en">Coming arrow</name>
+                                    <name lang="cs">Předchozí list</name>
+                                    <name lang="fr">Folio précédent</name>
+                                    <name lang="pl">Wejście adresowe</name>
+                                    <name lang="hu">Beérkező hivatkozás</name>
+                                    <name lang="nl">Referentie Vorig</name>
+                                </names>
+                                <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+                                <description>
+                                    <polygon x2="-1" style="line-style:normal;line-weight:normal;filling:black;color:black" x1="-1" antialias="true" y1="-4" y3="0" x4="-1" y2="4" closed="false" x3="9" y4="-4"/>
+                                    <line x2="12" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="9" antialias="false" y1="0" length2="1.5" end1="none" y2="0" end2="none" length1="1.5"/>
+                                    <dynamic_text uuid="{8ec41ce2-36d6-4fe3-b299-c8a48cb2182c}" Valignment="AlignTop" z="3" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_from="ElementInfo" text_width="-1" rotation="0" Halignment="AlignLeft" x="-44" frame="false" y="-11.5">
+                                        <text/>
+                                        <info_name>label</info_name>
+                                    </dynamic_text>
+                                    <terminal uuid="{d7fd0bec-9f05-4651-a50b-29d7ffabeb41}" name="" orientation="e" x="13" y="0"/>
+                                </description>
+                            </definition>
+                        </element>
+                    </category>
+                    <category name="395_electronics_semiconductors">
+                        <names>
+                            <name lang="es">Electrónica y semiconductores</name>
+                            <name lang="en">Electronics and semiconductors</name>
+                            <name lang="it">Elettronica e semiconduttori</name>
+                            <name lang="pl">Elektronika i półprzewodniki</name>
+                            <name lang="fr">Electronique et semi-conducteurs</name>
+                            <name lang="de">Elektronik und Halbleiter</name>
+                            <name lang="ja">電子と半導体</name>
+                            <name lang="ru">Электроника и полупроводники</name>
+                            <name lang="nl">Electronica en halfgeleiders</name>
+                            <name lang="el">Ηλεκτρονικά και ημιαγωγοί</name>
+                            <name lang="cs">Elektronika a polovodiče</name>
+                        </names>
+                        <category name="11_diodes">
+                            <names>
+                                <name lang="en">Diode</name>
+                                <name lang="it">Diodo</name>
+                                <name lang="pl">Diody</name>
+                                <name lang="de">Dioden</name>
+                                <name lang="fr">Diode</name>
+                                <name lang="cs">Diody</name>
+                                <name lang="nl">Diodes</name>
+                                <name lang="el">Δίοδοι</name>
+                                <name lang="ru">Диоды</name>
+                            </names>
+                            <element name="diode.elmt">
+                                <definition height="50" version="0.90" type="element" hotspot_x="10" hotspot_y="24" link_type="simple" width="20">
+                                    <uuid uuid="{3370ce8f-a3d6-4f62-88f5-a9b633263ab2}"/>
+                                    <names>
+                                        <name lang="cs">Dioda</name>
+                                        <name lang="ro">Dioda</name>
+                                        <name lang="pl">Dioda</name>
+                                        <name lang="nl">Diode</name>
+                                        <name lang="it">Diodo</name>
+                                        <name lang="de">Diode</name>
+                                        <name lang="fr">Diode</name>
+                                        <name lang="en">Diode</name>
+                                    </names>
+                                    <elementInformations/>
+                                    <informations>titus
+titus0818@yahoo.com</informations>
+                                    <description>
+                                        <polygon x2="6" style="line-style:normal;line-weight:normal;filling:white;color:black" x1="-6" antialias="false" y1="-5" y3="5" y2="-5" x3="0"/>
+                                        <line x2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" antialias="false" y1="20" length2="1.5" end1="none" y2="-20" end2="none" length1="1.5"/>
+                                        <line x2="5" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-5" antialias="false" y1="5" length2="1.5" end1="none" y2="5" end2="none" length1="1.5"/>
+                                        <dynamic_text uuid="{7f2960ef-f414-4b47-9924-b1a1854df28a}" Valignment="AlignTop" z="6" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_from="ElementInfo" text_width="-1" keep_visual_rotation="false" rotation="0" Halignment="AlignLeft" x="8" frame="false" y="-6.8334">
+                                            <text/>
+                                            <info_name>label</info_name>
+                                        </dynamic_text>
+                                        <terminal uuid="{9f48f539-d614-4c11-99be-7be9df4956d6}" type="Generic" name="A" orientation="n" x="0" y="-20"/>
+                                        <terminal uuid="{40077d9a-942a-4a3a-a58a-5e1381cc2efa}" type="Generic" name="K" orientation="s" x="0" y="20"/>
+                                    </description>
+                                </definition>
+                            </element>
+                        </category>
+                    </category>
+                </category>
+                <category name="98_graphics">
+                    <names>
+                        <name lang="da">Grafik</name>
+                        <name lang="es">Gráficos</name>
+                        <name lang="pl">Oznaczenia</name>
+                        <name lang="it">Grafica</name>
+                        <name lang="en">Graphics</name>
+                        <name lang="de">Grafik</name>
+                        <name lang="fr">Graphisme</name>
+                        <name lang="ja">グラフィック</name>
+                        <name lang="nl">Grafisch</name>
+                        <name lang="ru">Графика</name>
+                        <name lang="el">Γραφικά</name>
+                        <name lang="cs">Označení</name>
+                    </names>
+                    <category name="99_assembly_plan">
+                        <names>
+                            <name lang="it">Miniature per schemi di montaggio</name>
+                            <name lang="pl">Budowa rozdzielnic i sterownic</name>
+                            <name lang="en">Thumbnails for assembly plan</name>
+                            <name lang="de">Aufbauplanzeichnungen</name>
+                            <name lang="fr">Vignettes pour mise en armoire</name>
+                            <name lang="ja">組立図用サムネイル</name>
+                            <name lang="nl">Opbouwtekeningen</name>
+                            <name lang="cs">Náhledy montážního plánu</name>
+                        </names>
+                        <category name="01_thumbnails_mounting_plate">
+                            <names>
+                                <name lang="it">Miniature apparecchi guida DIN</name>
+                                <name lang="pl">Schemat montażowy</name>
+                                <name lang="en">Thumbnails for mounting plate</name>
+                                <name lang="de">Miniaturansichten für Montageplatte</name>
+                                <name lang="fr">Vignettes pour plaque de montage</name>
+                                <name lang="nl">Montageplaat miniaturen</name>
+                                <name lang="cs">Montážní schémata</name>
+                            </names>
+                            <category name="99_divers">
+                                <names>
+                                    <name lang="da">Diverse og ikke kategoriseret</name>
+                                    <name lang="es">Miscelánea y desordenados</name>
+                                    <name lang="pl">Różne</name>
+                                    <name lang="it">Varie non classificate</name>
+                                    <name lang="en">Miscellaneous and unsorted</name>
+                                    <name lang="de">Sonstiges und unsortiert</name>
+                                    <name lang="fr">Divers et non classés</name>
+                                    <name lang="nl">Diverse en ongesorteerd</name>
+                                    <name lang="ru">Разное и несортированное</name>
+                                    <name lang="el">Διάφορα και αταξινόμητα</name>
+                                    <name lang="cs">Různé</name>
+                                </names>
+                                <element name="circ_breaker_x2.elmt">
+                                    <definition height="90" version="0.5" type="element" hotspot_x="11" hotspot_y="43" link_type="thumbnail" width="40">
+                                        <uuid uuid="{b99e7c2f-bd4b-4541-8d33-09aa4e32660f}"/>
+                                        <names>
+                                            <name lang="fr">Disjoncteur bipolaire</name>
+                                            <name lang="pl">Wyłącznik dwubiegunowy</name>
+                                            <name lang="cs">Dvoupólový jistič</name>
+                                            <name lang="de">Leitungsschutzschalter 2-polig</name>
+                                            <name lang="el">Διπλός μικροαυτόματος διακόπτης</name>
+                                            <name lang="it">Interruttore 2 poli</name>
+                                            <name lang="ar">قاطع دائرة بقطبين</name>
+                                            <name lang="en">2-pole circuit breaker</name>
+                                            <name lang="nl">stroomonderbreker 2 polig</name>
+                                        </names>
+                                        <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+                                        <description>
+                                            <input tagg="label" size="9" rotate="true" text="_" x="3" y="-54.45"/>
+                                            <rect height="81" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" x="-9" width="36" y="-40"/>
+                                            <line x2="15" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="15" antialias="false" y1="-40.24" length2="1.5" end1="none" y2="-38.24" end2="none" length1="1.5"/>
+                                            <line x2="-3" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="-3" antialias="false" y1="-40.24" length2="1.5" end1="none" y2="-38.24" end2="none" length1="1.5"/>
+                                            <line x2="15" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="15" antialias="false" y1="39" length2="1.5" end1="none" y2="41.5" end2="none" length1="1.5"/>
+                                            <line x2="-3" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="-3" antialias="false" y1="39" length2="1.5" end1="none" y2="41.5" end2="none" length1="1.5"/>
+                                            <rect height="45" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" x="-9" width="36" y="-22"/>
+                                            <line x2="3" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="3" antialias="false" y1="-40.24" length2="1.5" end1="none" y2="-38.24" end2="none" length1="1.5"/>
+                                            <line x2="21" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="21" antialias="false" y1="-40.24" length2="1.5" end1="none" y2="-38.24" end2="none" length1="1.5"/>
+                                            <rect height="12" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" x="13" width="10" y="3"/>
+                                            <rect height="12" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" x="-5" width="10" y="3"/>
+                                            <line x2="3" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="3" antialias="false" y1="39" length2="1.5" end1="none" y2="41.5" end2="none" length1="1.5"/>
+                                            <line x2="21" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="21" antialias="false" y1="39" length2="1.5" end1="none" y2="41.5" end2="none" length1="1.5"/>
+                                            <arc height="11" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="true" start="60" angle="-300" x="-5.5" width="11" y="-39.5"/>
+                                            <arc height="11" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="true" start="60" angle="-300" x="12.5" width="11" y="-39.5"/>
+                                            <arc height="11" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="true" start="-120" angle="-300" x="-5.5" width="11" y="29.5"/>
+                                            <arc height="11" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="true" start="-120" angle="-300" x="12.5" width="11" y="29.5"/>
+                                            <circle style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" diameter="7" x="14.5" y="31.5"/>
+                                            <circle style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" diameter="7" x="-3.5" y="31.5"/>
+                                            <circle style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" diameter="7" x="14.5" y="-37.5"/>
+                                            <circle style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" diameter="7" x="-3.5" y="-37.5"/>
+                                            <line x2="21" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="15" antialias="false" y1="35" length2="1.5" end1="none" y2="35" end2="none" length1="1.5"/>
+                                            <line x2="3" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-3" antialias="false" y1="35" length2="1.5" end1="none" y2="35" end2="none" length1="1.5"/>
+                                            <line x2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" antialias="false" y1="32.9543" length2="1.5" end1="none" y2="36.9662" end2="none" length1="1.5"/>
+                                            <line x2="18" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="18" antialias="false" y1="32.9543" length2="1.5" end1="none" y2="36.9662" end2="none" length1="1.5"/>
+                                            <line x2="3" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-3" antialias="false" y1="-34" length2="1.5" end1="none" y2="-34" end2="none" length1="1.5"/>
+                                            <line x2="21" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="15" antialias="false" y1="-34" length2="1.5" end1="none" y2="-34" end2="none" length1="1.5"/>
+                                            <line x2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" antialias="false" y1="-36" length2="1.5" end1="none" y2="-32" end2="none" length1="1.5"/>
+                                            <line x2="18" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="18" antialias="false" y1="-36" length2="1.5" end1="none" y2="-32" end2="none" length1="1.5"/>
+                                            <rect height="3" style="line-style:normal;line-weight:thin;filling:black;color:white" antialias="false" x="-7" width="32" y="1"/>
+                                            <line x2="26" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="10" antialias="false" y1="18" length2="1.5" end1="none" y2="18" end2="none" length1="1.5"/>
+                                            <line x2="8" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="-8" antialias="false" y1="18" length2="1.5" end1="none" y2="18" end2="none" length1="1.5"/>
+                                            <line x2="26.0667" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="9.93846" antialias="false" y1="20" length2="1.5" end1="none" y2="20" end2="none" length1="1.5"/>
+                                            <line x2="8.06667" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="-8.06154" antialias="false" y1="20" length2="1.5" end1="none" y2="20" end2="none" length1="1.5"/>
+                                            <polygon x2="15" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="15" antialias="false" y1="42" y3="43" x4="21" x5="21" y5="43" y2="43" closed="false" x3="21" y4="41"/>
+                                            <polygon x2="-3" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-3" antialias="false" y1="42" y3="43" x4="3" x5="3" y5="43" y2="43" closed="false" x3="3" y4="41"/>
+                                            <line x2="24.4632" style="line-style:normal;line-weight:thin;filling:none;color:white" x1="-6.5814" antialias="false" y1="2" length2="1.5" end1="none" y2="2" end2="none" length1="1.5"/>
+                                            <line x2="14" style="line-style:normal;line-weight:thin;filling:none;color:white" x1="14" antialias="false" y1="11" length2="1.5" end1="none" y2="13" end2="none" length1="1.5"/>
+                                            <line x2="-4" style="line-style:normal;line-weight:thin;filling:none;color:white" x1="-4" antialias="false" y1="11" length2="1.5" end1="none" y2="13" end2="none" length1="1.5"/>
+                                            <line x2="16.2104" style="line-style:normal;line-weight:thin;filling:none;color:white" x1="15.8827" antialias="false" y1="12" length2="1.5" end1="none" y2="12" end2="none" length1="1.5"/>
+                                            <line x2="-1.78964" style="line-style:normal;line-weight:thin;filling:none;color:white" x1="-2.11725" antialias="false" y1="12" length2="1.5" end1="none" y2="12" end2="none" length1="1.5"/>
+                                            <circle style="line-style:normal;line-weight:thin;filling:none;color:white" antialias="true" diameter="2" x="0" y="11"/>
+                                            <circle style="line-style:normal;line-weight:thin;filling:none;color:white" antialias="true" diameter="2" x="18" y="11"/>
+                                            <polygon x2="4" style="line-style:normal;line-weight:thin;filling:none;color:white" x1="4" antialias="false" y1="11" y3="11" x4="2.65811" x5="2.65811" y5="13" y2="13" closed="false" x3="2.65811" y4="13"/>
+                                            <polygon x2="22" style="line-style:normal;line-weight:thin;filling:none;color:white" x1="22" antialias="false" y1="11" y3="11" x4="20.6581" x5="20.6581" y5="13" y2="13" closed="false" x3="20.6581" y4="13"/>
+                                            <input tagg="none" size="4" rotate="true" text="_A" x="-6" y="-15.5"/>
+                                            <line x2="9" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="9" antialias="false" y1="-39.9458" length2="1.5" end1="none" y2="41.358" end2="none" length1="1.5"/>
+                                        </description>
+                                    </definition>
+                                </element>
+                                <element name="borne.elmt">
+                                    <definition height="90" version="0.70" type="element" hotspot_x="15" hotspot_y="44" link_type="thumbnail" width="30">
+                                        <uuid uuid="{f990c83e-ce6e-42d7-bb22-72f41edb0387}"/>
+                                        <names>
+                                            <name lang="en">Terminal (feed-through)</name>
+                                            <name lang="fr">Borne (continuité)</name>
+                                            <name lang="es">Clema (introducción atravesada)</name>
+                                            <name lang="de">Klemme (Durchgang)</name>
+                                            <name lang="pl">Zacisk</name>
+                                            <name lang="cs">Svorka průchozí</name>
+                                        </names>
+                                        <elementInformations/>
+                                        <informations/>
+                                        <description>
+                                            <dynamic_text uuid="{87086c7c-763a-4651-8802-11e909444562}" Valignment="AlignTop" z="1" font="MS Shell Dlg 2,9,-1,5,75,0,0,0,0,0,Gras" text_from="UserText" text_width="-1" Halignment="AlignLeft" rotation="0" x="-8" frame="false" y="12">
+                                                <text>_</text>
+                                                <color>#ff00ff</color>
+                                            </dynamic_text>
+                                            <circle style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" diameter="7" x="-3.5" y="-24.5"/>
+                                            <circle style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" diameter="7" x="-3.5" y="16.5"/>
+                                            <line x2="-2" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="2" antialias="false" y1="18" length2="1.5" end1="none" y2="22" end2="none" length1="1.5"/>
+                                            <line x2="-2" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="2" antialias="false" y1="-23" length2="1.5" end1="none" y2="-19" end2="none" length1="1.5"/>
+                                            <line x2="2" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-2" antialias="false" y1="18" length2="1.5" end1="none" y2="22" end2="none" length1="1.5"/>
+                                            <line x2="2" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-2" antialias="false" y1="-23" length2="1.5" end1="none" y2="-19" end2="none" length1="1.5"/>
+                                            <rect height="80" style="line-style:normal;line-weight:hight;filling:none;color:black" antialias="false" rx="0" x="-10" width="20" y="-40" ry="0"/>
+                                            <line x2="0" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="0" antialias="false" y1="17" length2="1.5" end1="none" y2="23" end2="none" length1="1.5"/>
+                                            <line x2="0" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="0" antialias="false" y1="-24" length2="1.5" end1="none" y2="-18" end2="none" length1="1.5"/>
+                                            <rect height="24" style="line-style:normal;line-weight:thin;filling:gray;color:black" antialias="false" rx="0" x="-8" width="16" y="-12" ry="0"/>
+                                            <line x2="3" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="-3" antialias="false" y1="20" length2="1.5" end1="none" y2="20" end2="none" length1="1.5"/>
+                                            <line x2="3" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="-3" antialias="false" y1="-21" length2="1.5" end1="none" y2="-21" end2="none" length1="1.5"/>
+                                            <dynamic_text uuid="{0a7ec1aa-56f5-4d4e-85fa-f35ad1211760}" Valignment="AlignTop" z="15" font="MS Shell Dlg 2,4,-1,5,75,0,0,0,0,0,Gras" text_from="UserText" text_width="-1" Halignment="AlignLeft" rotation="0" x="-7" frame="false" y="-41">
+                                                <text>_</text>
+                                                <color>#ff00ff</color>
+                                            </dynamic_text>
+                                            <terminal orientation="n" x="0" y="-40"/>
+                                            <terminal orientation="s" x="0" y="40"/>
+                                        </description>
+                                    </definition>
+                                </element>
+                            </category>
+                        </category>
+                    </category>
+                </category>
+                <element name="din-connector.elmt">
+                    <definition height="90" version="0.90" type="element" hotspot_x="10" hotspot_y="44" link_type="simple" width="20">
+                        <uuid uuid="{cd9d23e6-72e7-4186-82b3-76fecda0eabd}"/>
+                        <names>
+                            <name lang="hu">Sorkapocs átmenő</name>
+                            <name lang="es">Clema (introducción atravesada)</name>
+                            <name lang="en">Terminal (feed-through)</name>
+                            <name lang="pl">Zacisk</name>
+                            <name lang="fr">Borne (continuité)</name>
+                            <name lang="de">Klemme (Durchgang)</name>
+                            <name lang="cs">Svorka průchozí</name>
+                        </names>
+                        <elementInformations/>
+                        <informations/>
+                        <description>
+                            <dynamic_text uuid="{1790f180-fec9-47b9-a796-ffbf350096e1}" Valignment="AlignTop" z="1" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_from="ElementInfo" text_width="-1" keep_visual_rotation="false" rotation="270" Halignment="AlignLeft" x="-12.5" frame="false" y="14">
+                                <text/>
+                                <info_name>label</info_name>
+                            </dynamic_text>
+                            <rect height="80" style="line-style:normal;line-weight:hight;filling:none;color:black" antialias="false" rx="0" x="-5" width="10" y="-40" ry="0"/>
+                            <rect height="24" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" rx="0" x="-4" width="8" y="-12" ry="0"/>
+                            <circle style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" diameter="6" x="-3" y="17"/>
+                            <terminal uuid="{b1c4ba1a-59d4-486a-8a61-255764b8f0b3}" type="Generic" name="" orientation="n" x="0" y="-40"/>
+                            <terminal uuid="{b51e5fc9-9fd8-4662-bde4-86b94aa4c095}" type="Generic" name="" orientation="s" x="0" y="40"/>
+                        </description>
+                    </definition>
+                </element>
+            </category>
+            <category name="20_logic">
+                <names>
+                    <name lang="it">Logica</name>
+                    <name lang="ru">Логика</name>
+                    <name lang="nl">Logica</name>
+                    <name lang="da">Logik</name>
+                    <name lang="en">Logic</name>
+                    <name lang="es">Lógica</name>
+                    <name lang="cs">Logika</name>
+                    <name lang="pl">Programowanie</name>
+                    <name lang="ja">論理</name>
+                    <name lang="el">Λογικά κυκλώματα</name>
+                    <name lang="de">Logik</name>
+                    <name lang="fr">Logique</name>
+                </names>
+                <category name="40_flowchart">
+                    <names>
+                        <name lang="it">Diagramma di flusso</name>
+                        <name lang="nl">Stroomschema</name>
+                        <name lang="da">Rutediagram</name>
+                        <name lang="en">Flow chart</name>
+                        <name lang="es">Organigrama</name>
+                        <name lang="cs">Funkční schéma</name>
+                        <name lang="pl">Schemat blokowy</name>
+                        <name lang="ja">フローチャート</name>
+                        <name lang="el">Οργανόγραμμα</name>
+                        <name lang="de">Ablaufdiagramm</name>
+                        <name lang="be">Organisatieschema</name>
+                        <name lang="fr">Organigramme</name>
+                    </names>
+                    <element name="cercle01.elmt">
+                        <definition height="30" version="0.5" type="element" hotspot_x="10" hotspot_y="13" link_type="simple" width="20">
+                            <uuid uuid="{e2b3ac2c-0ab4-473f-9d2f-b2fc4185c96a}"/>
+                            <names>
+                                <name lang="el">Κύκλος</name>
+                                <name lang="fr">cercle de suite</name>
+                                <name lang="cs">Kruh</name>
+                                <name lang="es">Circulo</name>
+                                <name lang="it">riferimento interno</name>
+                                <name lang="pl">Blok graniczny</name>
+                                <name lang="en">circle on</name>
+                                <name lang="nl">Cirkel aan</name>
+                            </names>
+                            <informations>ezza</informations>
+                            <description>
+                                <circle style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" diameter="16" x="-8" y="-8"/>
+                                <input tagg="label" size="9" rotate="true" text="_" x="6" y="-6.5"/>
+                                <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="0" x1="0" antialias="false" length2="1.5" y1="10" end1="none" y2="8" end2="none" length1="1.5"/>
+                                <terminal orientation="s" x="0" y="10"/>
+                            </description>
+                        </definition>
+                    </element>
+                </category>
+            </category>
+        </category>
+    </collection>
+</project>
